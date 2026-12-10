@@ -38,7 +38,7 @@ say("symbols kept (CPM > 1 in > 50% of 30 samples):", int(keep.sum()))
 genes = [g for g in common if g in L.index]
 say(f"universe genes present: {len(genes)} of {len(common)}")
 Rk = L.loc[genes].rank(axis=0, pct=True)
-fin = pd.read_csv(os.path.join(ROOT, "results", "final_vl_specific_signature.csv"))
+fin = pd.read_csv(os.path.join(ROOT, "results", "final_signature_genes.csv"))
 up = [g for g in fin.loc[fin.direction == "up", "gene"] if g in Rk.index]
 dn = [g for g in fin.loc[fin.direction == "down", "gene"] if g in Rk.index]
 say(f"final signature genes present: {len(up)}/20 up, {len(dn)}/20 down; missing:",

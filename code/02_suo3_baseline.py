@@ -19,7 +19,7 @@ r_i1 = auc(score(R["India1"], upI, dnI), *lab["India1"]); r_ml = auc(score(Rc["M
 say(f"REPRO India exp1 LOCO AUC = {r_i1:.3f} (frozen 0.900); Macedonia leish LOCO AUC = {r_ml:.3f} (frozen 0.879)")
 if round(r_i1, 3) != 0.900 or round(r_ml, 3) != 0.879:
     say("REPRODUCTION FAILED - stopping"); open(os.path.join(TAB, "suo3_run_log.txt"), "w").write("\n".join(log)); sys.exit(1)
-fin = pd.read_csv(os.path.join(TAB, "final_vl_specific_signature.csv"))
+fin = pd.read_csv(os.path.join(TAB, "final_signature_genes.csv"))
 upF, dnF = fin.loc[fin.direction == "up", "gene"].tolist(), fin.loc[fin.direction == "down", "gene"].tolist()
 upB, dnB = build(["India1", "India2", "Brazil", "MacL"])
 say("final signature rebuilt from all VL cohorts matches frozen gene list:", set(upB) == set(upF) and set(dnB) == set(dnF))

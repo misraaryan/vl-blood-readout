@@ -25,7 +25,7 @@ Independent cohort E-MTAB-8818 (12 active VL, 9 asymptomatic, 9 healthy; never u
 - **Disease state:** asymptomatic infection scores like health, and Indian patients' scores fall after treatment (Wilcoxon p = 0.039 and 0.002). The treatment response did not replicate in Sudan (p = 0.57).
 - **Limits:** the score does not separate VL from brucellosis or from enteric fever in Nepal (0.91 vs healthy), and much of its signal tracks relative neutropenia. It is a transferable readout of VL disease state, not a VL-specific test.
 
-Full tables are in `results/`.
+Full tables are in `results/`. The 40 signature genes, with their direction and per-cohort Welch t on ranks, are in `results/final_signature_genes.csv`.
 
 ## Repository layout
 
