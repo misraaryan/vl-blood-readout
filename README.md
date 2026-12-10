@@ -25,11 +25,11 @@ Independent cohort E-MTAB-8818 (12 active VL, 9 asymptomatic, 9 healthy; never u
 - **Disease state:** asymptomatic infection scores like health, and Indian patients' scores fall after treatment (Wilcoxon p = 0.039 and 0.002). The treatment response did not replicate in Sudan (p = 0.57).
 - **Limits:** the score does not separate VL from brucellosis or from enteric fever in Nepal (0.91 vs healthy), and much of its signal tracks relative neutropenia. It is a transferable readout of VL disease state, not a VL-specific test. The robustness analyses below add that it is also high in dengue, scrub and murine typhus and a second enteric fever cohort, and stays low in neutrophilic bacterial infection.
 
-Full tables are in `results/`. The 40 signature genes, with their direction and per-cohort Welch t on ranks, are in `results/final_signature_genes.csv`.
+Full tables are in `results/`, and the paper's Supplementary Material is `results/Supplementary_Material.xlsx`. The 40 signature genes, with their direction and per-cohort Welch t on ranks, are in `results/final_signature_genes.csv`.
 
 ## Robustness analyses
 
-Further pre-specified tests are in [`upgrade/`](upgrade/README.md): genes chosen after removing cell composition, a swap of the malaria exclusion and test cohorts, power for the asymptomatic groups, 4- and 6-gene panels, nine more comparison conditions (dengue, scrub and murine typhus, enteric fever, E. coli, bacterial sepsis, three TB cohorts), and paired tests against the Suo 3-gene score and a neutrophil score. They include results that limit the main claim. In particular, the readout is not specific against dengue or rickettsial fevers.
+Further robustness tests, whose plan (`upgrade/00_analysis_plan.md`) was specified and committed on 10 December 2026 before they were run but after the original results were known, are in [`upgrade/`](upgrade/README.md): genes chosen after removing cell composition, a swap of the malaria exclusion and test cohorts, power for the asymptomatic groups, 4- and 6-gene panels, nine more comparison conditions (dengue, scrub and murine typhus, enteric fever, E. coli, bacterial sepsis, three TB cohorts), and paired tests against the Suo 3-gene score and a neutrophil score. They include results that limit the main claim. In particular, the readout is not specific against dengue or rickettsial fevers.
 
 ## Repository layout
 

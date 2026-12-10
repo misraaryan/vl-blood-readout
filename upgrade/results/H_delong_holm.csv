@@ -1,0 +1,110 @@
+source,cohort_or_fold,comparison,comparator,signature_AUC,comparator_AUC,delong_p,holm_p,n_tests
+FG,final (all VL cohorts),UK TB vs healthy,Suo 3-gene (mean rank),0.335,0.931,0.0,0.0,109
+FG,final (all VL cohorts),UK TB vs healthy,low-neutrophil score,0.335,0.167,0.0,0.0,109
+FG,final (all VL cohorts),UK TB vs healthy,Suo 3-gene (published weights),0.335,0.99,0.0,0.0,109
+FG,final (all VL cohorts),Nepal enteric fever vs healthy,low-neutrophil score,0.914,0.479,0.0,0.0,109
+FG,final (all VL cohorts),Nepal culture-negative fever vs healthy,low-neutrophil score,0.768,0.508,0.0,0.0,109
+E,GSE51808 dengue (Affymetrix),dengue haemorrhagic fever vs healthy,Suo 3-gene (mean rank),1.0,0.378,0.0,0.0,109
+E,"GSE19491 TB, Berry 2010 (Illumina)",active TB vs healthy,Suo 3-gene (published weights),0.581,0.955,0.0,0.0,109
+E,"GSE19491 TB, Berry 2010 (Illumina)",active TB vs healthy,4-gene panel,0.581,0.248,0.0,0.0,109
+E,"GSE19491 TB, Berry 2010 (Illumina)",active TB vs healthy,6-gene panel,0.581,0.288,0.0,0.0,109
+E,"GSE107994 TB, Leicester (RNA-seq)",active TB vs healthy,low-neutrophil score,0.734,0.434,0.0,0.0,109
+E,"GSE107994 TB, Leicester (RNA-seq)",active TB vs healthy,Suo 3-gene (mean rank),0.734,0.967,0.0,0.0,109
+E,"GSE107994 TB, Leicester (RNA-seq)",active TB vs healthy,4-gene panel,0.734,0.28,0.0,0.0,109
+E,"GSE107994 TB, Leicester (RNA-seq)",active TB vs healthy,6-gene panel,0.734,0.425,0.0,0.0,109
+E,"GSE107994 TB, Leicester (RNA-seq)",active TB vs healthy,composition-residual signature,0.734,0.937,0.0,0.0,109
+E,GSE54514 sepsis (Illumina),"sepsis (survivors), day 1 vs healthy",4-gene panel,0.511,0.735,0.0001,0.0095,109
+E,"GSE107991 TB, London (RNA-seq)",active TB vs healthy,4-gene panel,0.544,0.167,0.0001,0.0095,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",dengue vs healthy,low-neutrophil score,0.949,0.468,0.0003,0.0279,109
+E,"GSE19491 TB, Berry 2010 (Illumina)",active TB vs healthy,low-neutrophil score,0.581,0.313,0.0004,0.0368,109
+FG,final (all VL cohorts),Uganda malaria vs healthy,low-neutrophil score,0.635,0.36,0.0005,0.0455,109
+E,"GSE19491 TB, Berry 2010 (Illumina)",active TB vs healthy,Suo 3-gene (mean rank),0.581,0.828,0.0006,0.054,109
+FG,final (all VL cohorts),UK pneumonia vs healthy,Suo 3-gene (published weights),0.328,0.595,0.0007,0.0623,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",scrub typhus (O. tsutsugamushi) vs healthy,Suo 3-gene (mean rank),0.979,0.576,0.0016,0.1408,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",dengue vs healthy,composition-residual signature,0.949,0.564,0.0018,0.1566,109
+FG,final (all VL cohorts),UK pneumonia vs healthy,Suo 3-gene (mean rank),0.328,0.624,0.0035,0.301,109
+FG,Macedonia held out,Macedonia leishmaniasis vs healthy,low-neutrophil score,0.879,0.673,0.004,0.34,109
+E,GSE54514 sepsis (Illumina),"sepsis (non-survivors), day 1 vs healthy",4-gene panel,0.685,0.895,0.0051,0.4284,109
+E,"GSE107991 TB, London (RNA-seq)",active TB vs healthy,6-gene panel,0.544,0.278,0.0077,0.6391,109
+E,GSE69528 sepsis/melioidosis (Illumina),melioidosis sepsis vs healthy,Suo 3-gene (published weights),0.521,0.787,0.0081,0.6642,109
+E,GSE54514 sepsis (Illumina),"sepsis (non-survivors), day 1 vs healthy",6-gene panel,0.685,0.846,0.01,0.81,109
+FG,Macedonia held out,Macedonia leishmaniasis vs brucellosis,low-neutrophil score,0.698,0.53,0.0101,0.81,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",E. coli infection vs healthy,low-neutrophil score,0.208,0.639,0.0128,1.0,109
+E,GSE69528 sepsis/melioidosis (Illumina),melioidosis sepsis vs healthy,6-gene panel,0.521,0.357,0.0142,1.0,109
+E,GSE54514 sepsis (Illumina),"sepsis (non-survivors), day 1 vs healthy",low-neutrophil score,0.685,0.87,0.0161,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",enteric fever (S. Typhi) vs healthy,Suo 3-gene (mean rank),0.905,0.548,0.0206,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",scrub typhus (O. tsutsugamushi) vs healthy,composition-residual signature,0.979,0.722,0.0216,1.0,109
+FG,final (all VL cohorts),Nepal culture-negative fever vs healthy,Suo 3-gene (mean rank),0.768,0.861,0.0275,1.0,109
+E,GSE69528 sepsis/melioidosis (Illumina),melioidosis sepsis vs healthy,4-gene panel,0.521,0.353,0.0292,1.0,109
+FG,final (all VL cohorts),Nepal enteric fever vs healthy,Suo 3-gene (published weights),0.914,0.999,0.0299,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",scrub typhus (O. tsutsugamushi) vs healthy,low-neutrophil score,0.979,0.729,0.0299,1.0,109
+E,GSE69528 sepsis/melioidosis (Illumina),other sepsis vs healthy,low-neutrophil score,0.485,0.351,0.0346,1.0,109
+E,GSE51808 dengue (Affymetrix),dengue fever vs healthy,Suo 3-gene (mean rank),0.994,0.809,0.0351,1.0,109
+E,GSE69528 sepsis/melioidosis (Illumina),other sepsis vs healthy,Suo 3-gene (mean rank),0.485,0.338,0.0385,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",murine typhus (R. typhi) vs healthy,Suo 3-gene (mean rank),0.894,0.576,0.0404,1.0,109
+FG,Macedonia held out,Macedonia brucellosis vs healthy,low-neutrophil score,0.796,0.726,0.0409,1.0,109
+E,"GSE19491 TB, Berry 2010 (Illumina)",active TB vs healthy,composition-residual signature,0.581,0.708,0.0458,1.0,109
+E,GSE54514 sepsis (Illumina),"sepsis (survivors), day 1 vs healthy",composition-residual signature,0.511,0.293,0.0487,1.0,109
+FG,final (all VL cohorts),E-MTAB-8818 VL vs asymptomatic,low-neutrophil score,0.954,0.796,0.0541,1.0,109
+E,GSE54514 sepsis (Illumina),"sepsis (survivors), day 1 vs healthy",6-gene panel,0.511,0.611,0.0703,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",murine typhus (R. typhi) vs healthy,low-neutrophil score,0.894,0.598,0.0731,1.0,109
+E,"GSE107991 TB, London (RNA-seq)",active TB vs healthy,Suo 3-gene (mean rank),0.544,0.778,0.0811,1.0,109
+FG,Macedonia held out,Macedonia leishmaniasis vs brucellosis,Suo 3-gene (mean rank),0.698,0.602,0.0813,1.0,109
+FG,final (all VL cohorts),UK pneumonia vs healthy,low-neutrophil score,0.328,0.248,0.0819,1.0,109
+E,GSE54514 sepsis (Illumina),"sepsis (non-survivors), day 1 vs healthy",Suo 3-gene (published weights),0.685,0.475,0.0841,1.0,109
+E,"GSE107991 TB, London (RNA-seq)",active TB vs healthy,composition-residual signature,0.544,0.714,0.094,1.0,109
+FG,final (all VL cohorts),E-MTAB-8818 VL vs asymptomatic,Suo 3-gene (mean rank),0.954,0.778,0.0948,1.0,109
+E,GSE54514 sepsis (Illumina),"sepsis (non-survivors), day 1 vs healthy",composition-residual signature,0.685,0.475,0.0999,1.0,109
+E,GSE69528 sepsis/melioidosis (Illumina),melioidosis sepsis vs healthy,low-neutrophil score,0.521,0.365,0.1034,1.0,109
+E,GSE69528 sepsis/melioidosis (Illumina),other sepsis vs healthy,composition-residual signature,0.485,0.391,0.1458,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",dengue vs healthy,Suo 3-gene (mean rank),0.949,0.776,0.1521,1.0,109
+E,"GSE107991 TB, London (RNA-seq)",active TB vs healthy,low-neutrophil score,0.544,0.365,0.1568,1.0,109
+FG,India held out,India exp2 VL vs healthy,low-neutrophil score,0.955,0.836,0.1716,1.0,109
+E,GSE51808 dengue (Affymetrix),dengue haemorrhagic fever vs healthy,low-neutrophil score,1.0,0.889,0.1923,1.0,109
+FG,final (all VL cohorts),E-MTAB-8818 VL vs healthy,low-neutrophil score,0.972,0.907,0.1936,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",E. coli infection vs healthy,Suo 3-gene (mean rank),0.208,0.5,0.2102,1.0,109
+FG,India held out,India exp1 VL vs healthy,Suo 3-gene (mean rank),0.9,0.8,0.2111,1.0,109
+E,GSE69528 sepsis/melioidosis (Illumina),other sepsis vs healthy,Suo 3-gene (published weights),0.485,0.401,0.218,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",E. coli infection vs healthy,4-gene panel,0.208,0.361,0.2222,1.0,109
+FG,final (all VL cohorts),E-MTAB-8818 VL vs healthy,Suo 3-gene (mean rank),0.972,0.87,0.2372,1.0,109
+E,GSE51808 dengue (Affymetrix),dengue fever vs healthy,4-gene panel,0.994,0.969,0.2511,1.0,109
+FG,final (all VL cohorts),Nepal enteric fever vs healthy,Suo 3-gene (mean rank),0.914,0.953,0.2583,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",murine typhus (R. typhi) vs healthy,composition-residual signature,0.894,0.758,0.2631,1.0,109
+FG,final (all VL cohorts),Uganda malaria vs healthy,Suo 3-gene (published weights),0.635,0.76,0.2872,1.0,109
+E,GSE51808 dengue (Affymetrix),dengue haemorrhagic fever vs healthy,4-gene panel,1.0,0.911,0.3211,1.0,109
+E,GSE51808 dengue (Affymetrix),dengue haemorrhagic fever vs healthy,6-gene panel,1.0,0.944,0.3404,1.0,109
+FG,India held out,India exp2 VL vs healthy,Suo 3-gene (published weights),0.955,1.0,0.3428,1.0,109
+FG,India held out,India exp1 VL vs healthy,low-neutrophil score,0.9,0.867,0.398,1.0,109
+FG,Brazil held out,Brazil VL vs healthy,low-neutrophil score,1.0,0.983,0.4028,1.0,109
+E,GSE51808 dengue (Affymetrix),dengue fever vs healthy,low-neutrophil score,0.994,0.981,0.4042,1.0,109
+E,GSE51808 dengue (Affymetrix),dengue fever vs healthy,6-gene panel,0.994,0.981,0.4042,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",enteric fever (S. Typhi) vs healthy,4-gene panel,0.905,0.964,0.4339,1.0,109
+E,GSE54514 sepsis (Illumina),"sepsis (survivors), day 1 vs healthy",low-neutrophil score,0.511,0.568,0.472,1.0,109
+E,GSE51808 dengue (Affymetrix),dengue fever vs healthy,composition-residual signature,0.994,1.0,0.4795,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",E. coli infection vs healthy,composition-residual signature,0.208,0.125,0.4873,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",scrub typhus (O. tsutsugamushi) vs healthy,6-gene panel,0.979,0.938,0.5448,1.0,109
+FG,Macedonia held out,Macedonia leishmaniasis vs healthy,Suo 3-gene (mean rank),0.879,0.855,0.5499,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",E. coli infection vs healthy,6-gene panel,0.208,0.278,0.557,1.0,109
+FG,India held out,India exp2 VL vs healthy,Suo 3-gene (mean rank),0.955,0.982,0.5623,1.0,109
+E,GSE54514 sepsis (Illumina),"sepsis (survivors), day 1 vs healthy",Suo 3-gene (published weights),0.511,0.425,0.5667,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",enteric fever (S. Typhi) vs healthy,6-gene panel,0.905,0.952,0.5747,1.0,109
+E,GSE54514 sepsis (Illumina),"sepsis (non-survivors), day 1 vs healthy",Suo 3-gene (mean rank),0.685,0.617,0.5797,1.0,109
+FG,final (all VL cohorts),Nepal culture-negative fever vs healthy,Suo 3-gene (published weights),0.768,0.792,0.6158,1.0,109
+FG,Macedonia held out,Macedonia brucellosis vs healthy,Suo 3-gene (mean rank),0.796,0.821,0.6709,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",enteric fever (S. Typhi) vs healthy,low-neutrophil score,0.905,0.869,0.7034,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",scrub typhus (O. tsutsugamushi) vs healthy,4-gene panel,0.979,0.965,0.7237,1.0,109
+E,GSE69528 sepsis/melioidosis (Illumina),melioidosis sepsis vs healthy,composition-residual signature,0.521,0.55,0.7267,1.0,109
+FG,India held out,India exp1 VL vs healthy,Suo 3-gene (published weights),0.9,0.917,0.7367,1.0,109
+E,GSE69528 sepsis/melioidosis (Illumina),melioidosis sepsis vs healthy,Suo 3-gene (mean rank),0.521,0.552,0.7513,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",murine typhus (R. typhi) vs healthy,6-gene panel,0.894,0.864,0.7848,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",dengue vs healthy,4-gene panel,0.949,0.936,0.8571,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",enteric fever (S. Typhi) vs healthy,composition-residual signature,0.905,0.893,0.8588,1.0,109
+E,GSE54514 sepsis (Illumina),"sepsis (survivors), day 1 vs healthy",Suo 3-gene (mean rank),0.511,0.485,0.8704,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",dengue vs healthy,6-gene panel,0.949,0.955,0.894,1.0,109
+FG,final (all VL cohorts),Uganda malaria vs healthy,Suo 3-gene (mean rank),0.635,0.651,0.908,1.0,109
+E,GSE69528 sepsis/melioidosis (Illumina),other sepsis vs healthy,6-gene panel,0.485,0.481,0.939,1.0,109
+E,GSE69528 sepsis/melioidosis (Illumina),other sepsis vs healthy,4-gene panel,0.485,0.482,0.9521,1.0,109
+FG,Brazil held out,Brazil VL vs healthy,Suo 3-gene (mean rank),1.0,1.0,1.0,1.0,109
+FG,Brazil held out,Brazil VL vs healthy,Suo 3-gene (published weights),1.0,1.0,1.0,1.0,109
+E,GSE51808 dengue (Affymetrix),dengue haemorrhagic fever vs healthy,composition-residual signature,1.0,1.0,1.0,1.0,109
+E,"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",murine typhus (R. typhi) vs healthy,4-gene panel,0.894,0.883,1.0,1.0,109

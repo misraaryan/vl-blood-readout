@@ -1,6 +1,6 @@
 # Robustness analyses
 
-These analyses test the main result further. The plan was written and pushed before any of them was run: see [`00_analysis_plan.md`](00_analysis_plan.md). The frozen results in `results/` are unchanged. Every analysis first reproduces the frozen held-out AUCs (India exp1 0.900, Macedonia 0.879) and the 40-gene list exactly, and stops if they differ.
+These analyses test the main result further. The plan was written and pushed (10 December 2026) before any of them was run, but after the original results were known: see [`00_analysis_plan.md`](00_analysis_plan.md). The frozen results in `results/` are unchanged. Every analysis first reproduces the frozen held-out AUCs (India exp1 0.900, Macedonia 0.879) and the 40-gene list exactly, and stops if they differ.
 
 CIs here use a fresh bootstrap stream (1,000 resamples, seed 0) for each comparison. They can differ by 0.01 to 0.02 from the frozen CIs for the same AUC. Use the frozen CIs for frozen numbers.
 
@@ -59,3 +59,7 @@ Deviations from the plan:
 ## Figure
 
 `code/12_fig4_specificity_all.py` draws `results/fig4_specificity_all_conditions.png` (Fig. 4 of the paper): directional AUC (95% CI) of the signature, the low-neutrophil score and the Suo 3-gene score for every comparison condition.
+
+## Multiple testing
+
+`code/13_holm_correction.py` applies a Holm correction across all 109 paired DeLong tests in `FG_suo_weighted_and_paired_delong.csv` and `E_new_mimic_cohorts.csv` and writes `results/H_delong_holm.csv`. Unadjusted p-values in the paper are descriptive. After correction, the signature's advantages over the neutrophil score in Macedonia (p = 0.004, Holm 0.34) and for leishmaniasis vs brucellosis (p = 0.010, Holm 0.81) are not significant.
