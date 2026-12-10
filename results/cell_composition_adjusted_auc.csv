@@ -1,0 +1,6 @@
+comparison,AUC raw score,AUC after removing 8 cell-type scores
+India exp1 VL vs healthy,0.9,0.65
+India exp2 VL vs healthy,0.955,0.582
+Brazil VL vs healthy,1.0,0.583
+Macedonia leish vs healthy,0.879,0.742
+Macedonia leish vs brucellosis,0.698,0.699

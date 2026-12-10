@@ -1,0 +1,18 @@
+comparison,n_pos,n_neg,suo3_AUC,suo3_CI,suo3_paired,frozen_signature_value,frozen_source
+India exp1 VL vs healthy,10,6,0.8,0.56-1.00,,0.900 (0.67-1.00),"loco_results.csv (VL-specific, held-out fold)"
+India exp2 VL vs healthy,11,10,0.982,0.91-1.00,,0.955 (0.84-1.00),"loco_results.csv (VL-specific, held-out fold)"
+Brazil VL vs DTH-negative healthy,8,15,1.0,1.00-1.00,,1.000 (1.00-1.00),"loco_results.csv (VL-specific, held-out fold)"
+Macedonia leishmaniasis vs healthy,16,31,0.855,0.68-0.98,,0.879 (0.74-0.99),"loco_results.csv (VL-specific, held-out fold)"
+Uganda malaria vs healthy,34,12,0.651,0.46-0.82,,0.635 (0.41-0.83); LOCO folds 0.554-0.576,specificity_all_comparison_diseases.csv (VL signature)
+UK TB vs healthy,40,118,0.931,0.89-0.96,,0.335 (0.24-0.44); LOCO folds 0.217-0.462,specificity_all_comparison_diseases.csv (VL signature)
+UK pneumonia vs healthy,16,118,0.624,0.47-0.76,,0.328 (0.18-0.49); LOCO folds 0.289-0.395,specificity_all_comparison_diseases.csv (VL signature)
+Macedonia brucellosis vs healthy,74,31,0.821,0.73-0.89,,0.796 (0.70-0.88),specificity_all_comparison_diseases.csv (VL signature) / Macedonia-held-out fold
+Macedonia leishmaniasis vs brucellosis,16,74,0.602,0.42-0.77,,0.698 (0.53-0.85),"loco_results.csv (VL-specific, held-out fold)"
+India (exp1+2 pooled) treated (day 30) vs healthy,22,16,0.472,0.29-0.66,,0.75,treated_asymptomatic_scores.csv (held-out-fold signature; no CI)
+India (exp1+2 pooled) Quantiferon+ asymptomatic vs healthy,17,16,0.555,0.35-0.75,,0.445,treated_asymptomatic_scores.csv (held-out-fold signature; no CI)
+India (exp1+2 pooled) DAT-high asymptomatic vs healthy,8,16,0.523,0.23-0.81,,0.438,treated_asymptomatic_scores.csv (held-out-fold signature; no CI)
+Brazil post-treatment (2-5 mo) vs healthy,8,15,0.783,0.55-0.95,,1.0,treated_asymptomatic_scores.csv (held-out-fold signature; no CI)
+Brazil DTH+ asymptomatic vs healthy,14,15,0.89,0.74-0.99,,0.548,treated_asymptomatic_scores.csv (held-out-fold signature; no CI)
+Nepal enteric fever (culture+) vs healthy,31,47,0.953,0.90-0.99,,0.914 (0.83-0.98),nepal_enteric_fever_specificity.csv (final signature)
+Nepal culture-negative fever vs healthy,71,47,0.861,0.79-0.93,,0.768 (0.69-0.85),nepal_enteric_fever_specificity.csv (final signature)
+Sudan paired pre vs post treatment (9 patients),9,9,,,6/9 dropped; median drop 0.010; Wilcoxon p 0.43,6/9 dropped; median drop 0.009; Wilcoxon p 0.57,sudan_treatment_response.csv (final signature)

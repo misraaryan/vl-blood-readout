@@ -1,0 +1,9 @@
+,median healthy,median leishmaniasis,median brucellosis,p leish vs bruc (Mann-Whitney)
+neutrophil,0.95,0.931,0.933,0.708
+monocyte,0.95,0.948,0.949,0.929
+T cell,0.826,0.829,0.859,0.0
+B cell,0.691,0.528,0.6,0.066
+NK cell,0.821,0.816,0.832,0.072
+plasma cell,0.207,0.188,0.166,0.072
+erythroid/reticulocyte,0.494,0.677,0.443,0.001
+platelet,0.713,0.836,0.691,0.0

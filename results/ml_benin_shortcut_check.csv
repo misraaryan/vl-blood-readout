@@ -1,0 +1,28 @@
+model | features,held-out VL cohort,within-Benin AUC malaria vs healthy (training data),mean score Benin healthy,mean score Benin malaria
+L1 logistic | ranks | all,India,0.554,0.017,0.021
+L1 logistic | ranks | all,Brazil,0.658,0.055,0.069
+L1 logistic | ranks | all,Macedonia,0.633,0.061,0.074
+Linear SVM | ranks | all,India,0.652,-0.83,-0.783
+Linear SVM | ranks | all,Brazil,0.645,-0.913,-0.852
+Linear SVM | ranks | all,Macedonia,0.607,-0.93,-0.886
+Random forest | ranks | all,India,0.664,0.002,0.007
+Random forest | ranks | all,Brazil,0.693,0.009,0.015
+Random forest | ranks | all,Macedonia,0.604,0.005,0.007
+L1 logistic | ranks | 40 VL-specific genes,India,0.487,0.007,0.006
+L1 logistic | ranks | 40 VL-specific genes,Brazil,0.511,0.034,0.03
+L1 logistic | ranks | 40 VL-specific genes,Macedonia,0.414,0.013,0.012
+Linear SVM | ranks | 40 VL-specific genes,India,0.368,-0.379,-0.448
+Linear SVM | ranks | 40 VL-specific genes,Brazil,0.478,-1.401,-1.44
+Linear SVM | ranks | 40 VL-specific genes,Macedonia,0.401,-1.793,-2.161
+Random forest | ranks | 40 VL-specific genes,India,0.528,0.004,0.005
+Random forest | ranks | 40 VL-specific genes,Brazil,0.572,0.02,0.025
+Random forest | ranks | 40 VL-specific genes,Macedonia,0.487,0.014,0.014
+L1 logistic | centred | all,India,0.418,0.027,0.024
+L1 logistic | centred | all,Brazil,0.725,0.224,0.246
+L1 logistic | centred | all,Macedonia,0.578,0.025,0.028
+Linear SVM | centred | all,India,0.529,-0.884,-0.879
+Linear SVM | centred | all,Brazil,0.506,-0.931,-0.925
+Linear SVM | centred | all,Macedonia,0.46,-1.004,-1.01
+Random forest | centred | all,India,0.502,0.007,0.007
+Random forest | centred | all,Brazil,0.546,0.016,0.018
+Random forest | centred | all,Macedonia,0.5,0.028,0.024

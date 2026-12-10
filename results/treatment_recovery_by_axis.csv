@@ -1,0 +1,7 @@
+experiment,axis,pairs,median active,median treated,median healthy,median % of gap recovered,Wilcoxon p
+India1,up axis,9,0.8,0.76,0.738,54%,0.039
+India1,down axis,9,-0.557,-0.623,-0.652,62%,0.055
+India1,neutrophil score,9,-0.82,-0.899,-0.926,69%,0.055
+India2,up axis,10,0.753,0.708,0.706,69%,0.0039
+India2,down axis,10,-0.556,-0.618,-0.636,78%,0.002
+India2,neutrophil score,10,-0.915,-0.943,-0.947,96%,0.0039

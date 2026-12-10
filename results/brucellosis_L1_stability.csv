@@ -1,0 +1,7 @@
+C,non-zero genes,AUC leish vs brucellosis,AUC leish vs healthy,AUC Uganda malaria vs healthy
+0.01,0,0.5,0.5,0.5
+0.03,1,0.817,0.944,0.652
+0.1,4,0.835,0.821,0.652
+0.3,6,0.895,0.817,0.605
+1.0,17,0.912,0.893,0.507
+3.0,19,0.896,0.891,0.471

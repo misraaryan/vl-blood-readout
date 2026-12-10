@@ -1,0 +1,10 @@
+test (directional AUC),VL-specific signature (held-out),low neutrophil score only,T-cell minus neutrophil score
+India exp1 VL vs healthy,0.9,0.867,0.833
+India exp2 VL vs healthy,0.955,0.836,0.9
+Brazil VL vs healthy,1.0,0.983,0.958
+Macedonia leish vs healthy,0.879,0.673,0.573
+Uganda malaria vs healthy,0.635,0.36,0.13
+UK TB vs healthy,0.335,0.167,0.067
+UK pneumonia vs healthy,0.328,0.248,0.234
+Macedonia brucellosis vs healthy,0.796,0.726,0.771
+Macedonia leish vs brucellosis,0.698,0.53,0.378

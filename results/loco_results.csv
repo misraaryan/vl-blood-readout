@@ -1,0 +1,31 @@
+held-out VL cohort,signature,n genes,test,AUC,95% CI,n_pos,n_neg
+India,Generic,40,India (exp1) vs controls,0.917,0.75-1.00,10,6
+India,Generic,40,India (exp2) vs controls,1.0,1.00-1.00,11,10
+India,Generic,40,Uganda malaria vs controls,0.917,0.82-0.99,34,12
+India,Generic,40,UK TB (GSE42834) vs controls,0.871,0.81-0.93,40,118
+India,Generic,40,UK pneumonia (GSE42834) vs controls,0.701,0.53-0.84,16,118
+India,VL-specific,40,India (exp1) vs controls,0.9,0.67-1.00,10,6
+India,VL-specific,40,India (exp2) vs controls,0.955,0.84-1.00,11,10
+India,VL-specific,40,Uganda malaria vs controls,0.576,0.35-0.79,34,12
+India,VL-specific,40,UK TB (GSE42834) vs controls,0.462,0.36-0.56,40,118
+India,VL-specific,40,UK pneumonia (GSE42834) vs controls,0.395,0.24-0.56,16,118
+Brazil,Generic,40,Brazil VL vs controls,1.0,1.00-1.00,8,15
+Brazil,Generic,40,Uganda malaria vs controls,0.895,0.77-0.99,34,12
+Brazil,Generic,40,UK TB (GSE42834) vs controls,0.735,0.65-0.81,40,118
+Brazil,Generic,40,UK pneumonia (GSE42834) vs controls,0.694,0.55-0.82,16,118
+Brazil,VL-specific,40,Brazil VL vs controls,1.0,1.00-1.00,8,15
+Brazil,VL-specific,40,Uganda malaria vs controls,0.569,0.38-0.75,34,12
+Brazil,VL-specific,40,UK TB (GSE42834) vs controls,0.376,0.28-0.47,40,118
+Brazil,VL-specific,40,UK pneumonia (GSE42834) vs controls,0.341,0.19-0.51,16,118
+Macedonia,Generic,40,Macedonia leishmaniasis vs controls,0.974,0.93-1.00,16,31
+Macedonia,Generic,40,Uganda malaria vs controls,0.848,0.69-0.97,34,12
+Macedonia,Generic,40,UK TB (GSE42834) vs controls,0.652,0.56-0.74,40,118
+Macedonia,Generic,40,UK pneumonia (GSE42834) vs controls,0.605,0.46-0.75,16,118
+Macedonia,Generic,40,Macedonia brucellosis vs controls,0.808,0.72-0.89,74,31
+Macedonia,Generic,40,Macedonia leishmaniasis vs brucellosis,0.804,0.67-0.92,16,74
+Macedonia,VL-specific,40,Macedonia leishmaniasis vs controls,0.879,0.74-0.99,16,31
+Macedonia,VL-specific,40,Uganda malaria vs controls,0.554,0.31-0.75,34,12
+Macedonia,VL-specific,40,UK TB (GSE42834) vs controls,0.217,0.14-0.31,40,118
+Macedonia,VL-specific,40,UK pneumonia (GSE42834) vs controls,0.289,0.13-0.46,16,118
+Macedonia,VL-specific,40,Macedonia brucellosis vs controls,0.796,0.70-0.88,74,31
+Macedonia,VL-specific,40,Macedonia leishmaniasis vs brucellosis,0.698,0.53-0.85,16,74

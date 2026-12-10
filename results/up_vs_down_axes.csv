@@ -1,0 +1,16 @@
+held-out fold,test,AUC up-genes only,AUC down-genes only,AUC full score,rho up-axis vs neutrophil,rho down-axis vs neutrophil
+India,held-out VL (India1),0.917,0.9,0.9,-0.84,-0.87
+India,held-out VL (India2),0.9,0.991,0.955,-0.67,-0.75
+India,Uganda malaria,0.659,0.527,0.576,-0.43,-0.34
+India,UK TB,0.621,0.377,0.462,-0.44,-0.81
+India,UK pneumonia,0.485,0.358,0.395,-0.44,-0.81
+Brazil,held-out VL (Brazil),1.0,1.0,1.0,-0.59,-0.77
+Brazil,Uganda malaria,0.488,0.623,0.569,-0.46,-0.51
+Brazil,UK TB,0.472,0.317,0.376,-0.53,-0.79
+Brazil,UK pneumonia,0.391,0.353,0.341,-0.53,-0.79
+Macedonia,held-out VL (MacL),0.897,0.835,0.879,-0.63,-0.87
+Macedonia,Uganda malaria,0.576,0.515,0.554,-0.56,-0.72
+Macedonia,UK TB,0.27,0.224,0.217,-0.65,-0.88
+Macedonia,UK pneumonia,0.309,0.296,0.289,-0.65,-0.88
+Macedonia,Macedonia brucellosis,0.767,0.781,0.796,-0.63,-0.87
+Macedonia,leish vs brucellosis,0.79,0.575,0.698,-0.63,-0.87

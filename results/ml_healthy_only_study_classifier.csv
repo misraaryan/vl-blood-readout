@@ -1,0 +1,4 @@
+model,5-fold CV AUC: Benin healthy vs VL-cohort healthy
+L1 logistic,1.0
+Linear SVM,1.0
+Random forest,1.0

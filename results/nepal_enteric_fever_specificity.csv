@@ -1,0 +1,7 @@
+score,enteric fever (culture+) vs healthy,culture-negative fever vs healthy,enteric fever vs culture-negative fever
+VL-specific signature (final),0.914,0.768,0.607
+low neutrophil score,0.479,0.508,0.477
+L1 40-gene model (brucellosis lead),0.766,0.801,0.517
+"signature, India-held-out fold",0.932,0.809,0.558
+"signature, Brazil-held-out fold",0.932,0.773,0.608
+"signature, Macedonia-held-out fold",0.808,0.695,0.559

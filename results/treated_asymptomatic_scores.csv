@@ -1,0 +1,10 @@
+cohort (held out),group,n,median score,AUC active VL vs group,95% CI,AUC group vs healthy (0.5 = like healthy)
+India,healthy,16,0.086,0.935,0.83-1.00,
+India,treated (day 30),22,0.124,0.853,0.71-0.97,0.75
+India,Quantiferon+ asymptomatic,17,0.049,0.927,0.82-1.00,0.445
+India,DAT-high asymptomatic,8,0.039,0.875,0.69-1.00,0.438
+India,active VL,21,0.224,,,
+Brazil,healthy,15,-0.073,1.0,1.00-1.00,
+Brazil,post-treatment (2-5 mo),8,0.055,0.969,0.86-1.00,1.0
+Brazil,DTH+ asymptomatic,14,-0.068,1.0,1.00-1.00,0.548
+Brazil,active VL,8,0.207,,,

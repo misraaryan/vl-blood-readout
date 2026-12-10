@@ -1,0 +1,9 @@
+cohort / subgroup,LR statistic or n,p-value or flagged
+India1,0.16,0.69
+India1 VL with normal-range neutrophil score,3.0,signature z>=2 flags 2
+India2,9.15,0.0025
+India2 VL with normal-range neutrophil score,5.0,signature z>=2 flags 0
+Brazil,8.53,0.0035
+Brazil VL with normal-range neutrophil score,2.0,signature z>=2 flags 2
+MacL,20.89,4.9e-06
+MacL VL with normal-range neutrophil score,9.0,signature z>=2 flags 5

@@ -1,0 +1,16 @@
+site,n local controls,healthy not drawn,specificity (undrawn healthy),% flagged: VL,% flagged: DAT-high asymptomatic,% flagged: Quantiferon+ asymptomatic,% flagged: treated day 30,% flagged: DTH+ asymptomatic,% flagged: post-treatment,% flagged: brucellosis,% flagged: malaria,% flagged: TB,% flagged: pneumonia
+India (Illumina),5,11,1.00 [1.00-1.00],67 [62-86],12 [12-12],6 [0-6],9 [9-18],,,,,,
+India (Illumina),10,6,1.00 [1.00-1.00],67 [62-71],12 [12-12],6 [0-6],9 [9-14],,,,,,
+India (Illumina),15,1,1.00 [1.00-1.00],67 [62-67],12 [12-12],6 [0-6],9 [9-9],,,,,,
+Brazil (Illumina),5,10,1.00 [1.00-1.00],100 [100-100],,,,0 [0-0],100 [100-100],,,,
+Brazil (Illumina),10,5,1.00 [1.00-1.00],100 [100-100],,,,0 [0-0],100 [100-100],,,,
+Macedonia (RNA-seq),5,26,0.92 [0.88-0.96],81 [81-81],,,,,,50 [39-62],,,
+Macedonia (RNA-seq),10,21,0.95 [0.90-1.00],81 [44-81],,,,,,47 [20-58],,,
+Macedonia (RNA-seq),15,16,0.94 [0.88-1.00],81 [56-81],,,,,,47 [28-55],,,
+Macedonia (RNA-seq),20,11,1.00 [0.91-1.00],69 [69-81],,,,,,30 [30-50],,,
+"Uganda (Illumina, children)",5,7,1.00 [0.71-1.00],,,,,,,,0 [0-9],,
+"Uganda (Illumina, children)",10,2,1.00 [1.00-1.00],,,,,,,,0 [0-6],,
+"UK (Illumina, centred)",5,113,0.99 [0.91-1.00],,,,,,,,,0 [0-2],0 [0-6]
+"UK (Illumina, centred)",10,108,0.99 [0.96-1.00],,,,,,,,,0 [0-2],0 [0-0]
+"UK (Illumina, centred)",15,103,0.99 [0.97-1.00],,,,,,,,,0 [0-2],0 [0-0]
+"UK (Illumina, centred)",20,98,0.99 [0.97-1.00],,,,,,,,,0 [0-2],0 [0-0]

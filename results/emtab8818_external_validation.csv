@@ -1,0 +1,13 @@
+score,comparison,n_pos,n_neg,AUC,CI_95,calib_specificity_undrawn_healthy,calib_pct_VL_flagged,calib_pct_asymptomatic_flagged
+"VL signature (final, all-cohort)",active VL vs healthy,12,9,0.972,0.89-1.00,,,
+"VL signature (final, all-cohort)",asymptomatic vs healthy (0.5 = like healthy),9,9,0.556,0.26-0.85,,,
+"VL signature (final, all-cohort)",active VL vs asymptomatic,12,9,0.954,0.82-1.00,,,
+low-neutrophil score (minus mean rank of markers),active VL vs healthy,12,9,0.907,0.74-1.00,,,
+low-neutrophil score (minus mean rank of markers),asymptomatic vs healthy (0.5 = like healthy),9,9,0.63,0.34-0.91,,,
+low-neutrophil score (minus mean rank of markers),active VL vs asymptomatic,12,9,0.796,0.59-0.97,,,
+"Suo 3-gene (IFNG, GBP5, MX2)",active VL vs healthy,12,9,0.87,0.68-1.00,,,
+"Suo 3-gene (IFNG, GBP5, MX2)",asymptomatic vs healthy (0.5 = like healthy),9,9,0.679,0.40-0.92,,,
+"Suo 3-gene (IFNG, GBP5, MX2)",active VL vs asymptomatic,12,9,0.778,0.57-0.96,,,
+"VL signature (final, all-cohort)","local calibration: 5 healthy drawn, z>=2, 1000 draws, median [IQR]",,,,,1.00 [1.00-1.00],91.67 [91.67-91.67],0.00 [0.00-11.11]
+low-neutrophil score (minus mean rank of markers),"local calibration: 5 healthy drawn, z>=2, 1000 draws, median [IQR]",,,,,1.00 [0.75-1.00],75.00 [75.00-91.67],22.22 [22.22-33.33]
+"Suo 3-gene (IFNG, GBP5, MX2)","local calibration: 5 healthy drawn, z>=2, 1000 draws, median [IQR]",,,,,1.00 [1.00-1.00],41.67 [41.67-58.33],0.00 [0.00-0.00]

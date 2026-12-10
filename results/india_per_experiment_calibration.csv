@@ -1,0 +1,5 @@
+experiment,n controls,z cutoff,specificity (undrawn healthy),% flagged active VL,% flagged DAT-high asymptomatic,% flagged Quantiferon+ asymptomatic,% flagged treated (day 30)
+India1,5,1.5,1.0,90,0,0,60
+India1,5,2.0,1.0,90,0,0,30
+India2,5,1.5,1.0,82,17,11,8
+India2,5,2.0,1.0,45,17,0,8
