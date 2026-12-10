@@ -34,7 +34,7 @@ ax.set_yticks([y for y,_ in labels]); ax.set_yticklabels([n for _,n in labels])
 ax.axvline(0.5,color="0.4",ls="--",lw=0.7); ax.set_xlim(0,1.02)
 ax.set_xlabel("Directional AUC vs own healthy controls\n(last row: leishmaniasis vs brucellosis)")
 from matplotlib.lines import Line2D
-h=[Line2D([],[],color=GREY,lw=1.2,label="Generic"),Line2D([],[],color=BLUE,lw=1.2,label="Malaria-filtered"),
+h=[Line2D([],[],color=GREY,lw=1.2,label="Generic"),Line2D([],[],color=BLUE,lw=1.2,label="Malaria-excluded"),
    Line2D([],[],marker="o",color="k",ls="none",ms=3.2,label="India held out"),Line2D([],[],marker="s",color="k",ls="none",ms=3.2,label="Brazil held out"),
    Line2D([],[],marker="^",color="k",ls="none",ms=3.2,label="Macedonia held out")]
 ax.legend(handles=h,loc="upper center",bbox_to_anchor=(0.4,-0.30),ncol=2,frameon=False,fontsize=6.5)
@@ -48,13 +48,13 @@ fig,ax=plt.subplots(figsize=(3.5,2.9))
 for i,d in enumerate(dis):
     y0=len(dis)-1-i
     vals={r["score"]:(float(r["directional AUC"]),float(r["CI low"]),float(r["CI high"])) for r in sp if r["comparison disease vs its healthy controls"]==d}
-    for (lab,v,col,off) in (("Malaria-filtered signature",vals["VL signature"],BLUE,0.22),("Low-neutrophil score",vals["Low-neutrophil score"],GREY,0),("Suo 3-gene score",suo[d],ORANGE,-0.22)):
+    for (lab,v,col,off) in (("Malaria-excluded signature",vals["VL signature"],BLUE,0.22),("Low-neutrophil score",vals["Low-neutrophil score"],GREY,0),("Suo 3-gene score",suo[d],ORANGE,-0.22)):
         a,lo,hi=v; y=y0+off
         ax.plot([lo,hi],[y,y],color=col,lw=0.8); ax.plot(a,y,"o",color=col,ms=3.2,mec="white",mew=0.4)
 ax.set_yticks(range(len(dis))[::-1]); ax.set_yticklabels(dis)
 ax.axvline(0.5,color="0.4",ls="--",lw=0.7); ax.set_xlim(0,1.02)
 ax.set_xlabel("Directional AUC vs own healthy controls\n(higher = more VL-like)")
-h=[Line2D([],[],color=c,marker="o",ms=3.2,lw=1,label=l) for l,c in (("Malaria-filtered signature",BLUE),("Low-neutrophil score",GREY),("Suo 3-gene score",ORANGE))]
+h=[Line2D([],[],color=c,marker="o",ms=3.2,lw=1,label=l) for l,c in (("Malaria-excluded signature",BLUE),("Low-neutrophil score",GREY),("Suo 3-gene score",ORANGE))]
 ax.legend(handles=h,loc="upper center",bbox_to_anchor=(0.4,-0.27),ncol=2,frameon=False,fontsize=6.5)
 fig.tight_layout(); fig.savefig(OUT+"fig4_specificity.png",dpi=600,bbox_inches="tight",pad_inches=0.03); plt.close(fig)
 # Fig. 3 (treated and asymptomatic groups) is results/paper_figures/fig3_treated_asymptomatic.png.

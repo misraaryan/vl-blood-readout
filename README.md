@@ -11,7 +11,7 @@ The study asks whether a simple rank-based whole-blood score for visceral leishm
 
 Directional AUC against each study's own healthy controls (higher = more VL-like), range across LOCO folds:
 
-| Test | Generic signature | Malaria-filtered signature |
+| Test | Generic signature | Malaria-excluded signature |
 |---|---|---|
 | Held-out VL vs healthy | 0.92 to 1.00 | 0.88 to 1.00 |
 | Uganda malaria | 0.85 to 0.92 | 0.55 to 0.58 |
