@@ -13,6 +13,8 @@ Fixed rules (set before scoring):
 - Within-sample percentile ranks over the 8,895-gene universe genes present in the series.
 - Scores: frozen 40-gene signature; low-neutrophil score; Suo 3-gene mean rank; Suo published weights (Illumina only);
   final 4- and 6-gene panels (rank form); composition-residual signature (slopes from upgrade/results).
+- Deviation (added after GSE206829, whose deposited log-ratios are ~53% "null"): a sample whose score cannot be
+  computed (all genes of that score missing) is dropped for that score only, and the drop is logged. Ranks skip missing values.
 - AUC with percentile bootstrap 95% CI (1,000 resamples, seed 0); paired DeLong test signature vs each comparator."""
 import os, sys, re, gzip, glob, argparse, io, numpy as np, pandas as pd
 from scipy import stats
@@ -75,7 +77,7 @@ def annot_map(gpl):
         with gzip.open(f[0], "rt", errors="replace") as fh:
             lines = [l for l in fh if not l.startswith(("!", "#", "^"))]
         A = pd.read_csv(io.StringIO("".join(lines)), sep="\t", dtype=str, low_memory=False)
-        return A.set_index("ID")["IDENTIFIER"].dropna()
+        return A.set_index("ID")["IDENTIFIER" if "IDENTIFIER" in A.columns else "Gene symbol"].dropna()
     f = find(f"{gpl}_family.soft.gz")[0]; rows, inside = [], False
     with gzip.open(f, "rt", errors="replace") as fh:
         for l in fh:
@@ -146,7 +148,7 @@ COHORTS["GSE51808 dengue (Affymetrix)"] = gse51808
 def gse54514():
     M, ann = read_matrix(find("GSE54514_series_matrix.txt.gz")[0])
     s = col(ann, "disease status", "group", "status").str.lower(); t = col(ann, "time", "day").str.lower()
-    d1 = t.str.contains(r"\b(d1|day 1|day1)\b")
+    d1 = t.str.contains(r"(?:\b|_)(?:d1|day 1|day1)\b")
     grp = pd.Series("", index=ann.index); grp[d1 & s.str.contains("healthy|control")] = "healthy"
     grp[d1 & s.str.contains("sepsis") & ~s.str.contains("non")] = "sepsis (survivors), day 1"
     grp[d1 & s.str.contains("sepsis") & s.str.contains("non")] = "sepsis (non-survivors), day 1"
@@ -166,7 +168,7 @@ def gse19491():
     wb = src.str.contains("whole blood")
     tp = ann[[c for c in ann.columns if re.search("time|treatment", c, re.I)]].astype(str).agg(" ".join, axis=1).str.lower() \
         if any(re.search("time|treatment", c, re.I) for c in ann.columns) else pd.Series("", index=ann.index)
-    base = ~tp.str.contains(r"\b(2|12)\s*month|week|post") | tp.str.contains(r"\b0\s*month|pre|baseline")
+    base = ~tp.str.contains(r"\b(?:2|12)[\s_]*month|week|post") | tp.str.contains(r"\b0[\s_]*month|pre|baseline")
     grp = pd.Series("", index=ann.index); grp[wb & ill.str.contains("control")] = "healthy"
     grp[wb & base & ill.str.contains(r"\bptb\b|active|pulmonary tb")] = "active TB"
     return M, ann, grp, "GPL6947", "max", True
@@ -201,7 +203,7 @@ def gse206829():
     s = ann[cols2 + ["source_name_ch2"]].astype(str).agg(" | ".join, axis=1).str.lower() if "source_name_ch2" in ann.columns else ann[cols2].astype(str).agg(" | ".join, axis=1).str.lower()
     grp = pd.Series("", index=ann.index); grp[s.str.contains("healthy")] = "healthy"
     for k, v in (("dengue", "dengue"), ("orientia|tsutsugamushi|scrub", "scrub typhus (O. tsutsugamushi)"),
-                 ("typhi[^m]|salmonella|s\\. typhi", "enteric fever (S. Typhi)"), ("rickettsia typhi|murine", "murine typhus (R. typhi)"),
+                 ("rickettsia typhi|murine", "murine typhus (R. typhi)"), ("typhi[^m]|salmonella|s\\. typhi", "enteric fever (S. Typhi)"),
                  ("e\\. coli|escherichia", "E. coli infection")):
         grp[s.str.contains(k) & (grp == "")] = v
     return M, ann, grp, "GPL20858", "mean", False
@@ -227,10 +229,13 @@ for name, loader in COHORTS.items():
         if P.sum() < 5 or H.sum() < 5: say(f"  skip {dis}: too few"); continue
         base = sc["frozen 40-gene signature"][0]
         for sname, (s, ng) in sc.items():
-            a, c = ci(s, P, H)
-            rows.append(dict(cohort=name, comparison=f"{dis} vs healthy", n_pos=int(P.sum()), n_neg=int(H.sum()), score=sname,
+            ok = ~np.isnan(s) & ~np.isnan(base); dropped = int(((P | H) & ~ok).sum())
+            if dropped: say(f"  {sname}, {dis}: {dropped} sample(s) with missing score dropped")
+            Pk, Hk = P & ok, H & ok
+            a, c = ci(s, Pk, Hk)
+            rows.append(dict(cohort=name, comparison=f"{dis} vs healthy", n_pos=int(Pk.sum()), n_neg=int(Hk.sum()), score=sname,
                              genes_present=ng, AUC=a, CI_95=c,
-                             delong_p_vs_signature="" if sname == "frozen 40-gene signature" else round(delong(base, s, P, H), 4)))
+                             delong_p_vs_signature="" if sname == "frozen 40-gene signature" else round(delong(base, s, Pk, Hk), 4)))
         say("  " + dis + ": " + "; ".join(f"{r['score']} {r['AUC']}" for r in rows if r["cohort"] == name and r["comparison"] == f"{dis} vs healthy"))
 if not args.inspect:
     E = pd.DataFrame(rows); E.to_csv(os.path.join(OUT, "E_new_mimic_cohorts.csv"), index=False)
