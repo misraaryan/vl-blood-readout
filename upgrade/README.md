@@ -55,3 +55,7 @@ Deviations from the plan:
 - The signature is lower than Suo in UK TB (0.335 vs 0.931 and 0.990; p < 0.001) and UK pneumonia (0.328 vs 0.624 and 0.595; p ≤ 0.004).
 - For leishmaniasis vs brucellosis (Macedonia held out), the signature scores 0.698, against 0.530 for the low-neutrophil score (p = 0.010) and 0.602 for Suo (p = 0.081).
 - Against the low-neutrophil score in Macedonia VL vs healthy: 0.879 vs 0.673 (p = 0.004).
+
+## Figure
+
+`code/12_fig4_specificity_all.py` draws `results/fig4_specificity_all_conditions.png` (Fig. 4 of the paper): directional AUC (95% CI) of the signature, the low-neutrophil score and the Suo 3-gene score for every comparison condition.
