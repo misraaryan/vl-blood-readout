@@ -27,6 +27,10 @@ Independent cohort E-MTAB-8818 (12 active VL, 9 asymptomatic, 9 healthy; never u
 
 Full tables are in `results/`. The 40 signature genes, with their direction and per-cohort Welch t on ranks, are in `results/final_signature_genes.csv`.
 
+## Robustness analyses
+
+Further pre-specified tests are in [`upgrade/`](upgrade/README.md): genes chosen after removing cell composition, a swap of the malaria exclusion and test cohorts, power for the asymptomatic groups, 4- and 6-gene panels, nine more comparison conditions (dengue, scrub and murine typhus, enteric fever, E. coli, bacterial sepsis, three TB cohorts), and paired tests against the Suo 3-gene score and a neutrophil score. They include results that limit the main claim. In particular, the readout is not specific against dengue or rickettsial fevers.
+
 ## Repository layout
 
 ```

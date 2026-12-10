@@ -1,0 +1,90 @@
+cohort,comparison,n_pos,n_neg,score,genes_present,AUC,CI_95,delong_p_vs_signature
+GSE51808 dengue (Affymetrix),dengue fever vs healthy,18,9,frozen 40-gene signature,40,0.994,0.97-1.00,
+GSE51808 dengue (Affymetrix),dengue fever vs healthy,18,9,low-neutrophil score,7,0.981,0.92-1.00,0.4042
+GSE51808 dengue (Affymetrix),dengue fever vs healthy,18,9,Suo 3-gene (mean rank),3,0.809,0.63-0.96,0.0351
+GSE51808 dengue (Affymetrix),dengue fever vs healthy,18,9,4-gene panel,4,0.969,0.90-1.00,0.2511
+GSE51808 dengue (Affymetrix),dengue fever vs healthy,18,9,6-gene panel,6,0.981,0.93-1.00,0.4042
+GSE51808 dengue (Affymetrix),dengue fever vs healthy,18,9,composition-residual signature,37,1.0,1.00-1.00,0.4795
+GSE51808 dengue (Affymetrix),dengue haemorrhagic fever vs healthy,10,9,frozen 40-gene signature,40,1.0,1.00-1.00,
+GSE51808 dengue (Affymetrix),dengue haemorrhagic fever vs healthy,10,9,low-neutrophil score,7,0.889,0.69-1.00,0.1923
+GSE51808 dengue (Affymetrix),dengue haemorrhagic fever vs healthy,10,9,Suo 3-gene (mean rank),3,0.378,0.11-0.69,0.0
+GSE51808 dengue (Affymetrix),dengue haemorrhagic fever vs healthy,10,9,4-gene panel,4,0.911,0.70-1.00,0.3211
+GSE51808 dengue (Affymetrix),dengue haemorrhagic fever vs healthy,10,9,6-gene panel,6,0.944,0.80-1.00,0.3404
+GSE51808 dengue (Affymetrix),dengue haemorrhagic fever vs healthy,10,9,composition-residual signature,37,1.0,1.00-1.00,1.0
+GSE54514 sepsis (Illumina),"sepsis (non-survivors), day 1 vs healthy",9,18,frozen 40-gene signature,39,0.685,0.46-0.89,
+GSE54514 sepsis (Illumina),"sepsis (non-survivors), day 1 vs healthy",9,18,low-neutrophil score,7,0.87,0.65-1.00,0.0161
+GSE54514 sepsis (Illumina),"sepsis (non-survivors), day 1 vs healthy",9,18,Suo 3-gene (mean rank),3,0.617,0.38-0.84,0.5797
+GSE54514 sepsis (Illumina),"sepsis (non-survivors), day 1 vs healthy",9,18,Suo 3-gene (published weights),3,0.475,0.21-0.77,0.0841
+GSE54514 sepsis (Illumina),"sepsis (non-survivors), day 1 vs healthy",9,18,4-gene panel,4,0.895,0.74-0.99,0.0051
+GSE54514 sepsis (Illumina),"sepsis (non-survivors), day 1 vs healthy",9,18,6-gene panel,6,0.846,0.66-0.99,0.01
+GSE54514 sepsis (Illumina),"sepsis (non-survivors), day 1 vs healthy",9,18,composition-residual signature,38,0.475,0.22-0.73,0.0999
+GSE54514 sepsis (Illumina),"sepsis (survivors), day 1 vs healthy",26,18,frozen 40-gene signature,39,0.511,0.33-0.68,
+GSE54514 sepsis (Illumina),"sepsis (survivors), day 1 vs healthy",26,18,low-neutrophil score,7,0.568,0.39-0.74,0.472
+GSE54514 sepsis (Illumina),"sepsis (survivors), day 1 vs healthy",26,18,Suo 3-gene (mean rank),3,0.485,0.31-0.67,0.8704
+GSE54514 sepsis (Illumina),"sepsis (survivors), day 1 vs healthy",26,18,Suo 3-gene (published weights),3,0.425,0.26-0.60,0.5667
+GSE54514 sepsis (Illumina),"sepsis (survivors), day 1 vs healthy",26,18,4-gene panel,4,0.735,0.57-0.89,0.0001
+GSE54514 sepsis (Illumina),"sepsis (survivors), day 1 vs healthy",26,18,6-gene panel,6,0.611,0.43-0.79,0.0703
+GSE54514 sepsis (Illumina),"sepsis (survivors), day 1 vs healthy",26,18,composition-residual signature,38,0.293,0.15-0.46,0.0487
+GSE69528 sepsis/melioidosis (Illumina),melioidosis sepsis vs healthy,29,28,frozen 40-gene signature,37,0.521,0.36-0.66,
+GSE69528 sepsis/melioidosis (Illumina),melioidosis sepsis vs healthy,29,28,low-neutrophil score,7,0.365,0.23-0.51,0.1034
+GSE69528 sepsis/melioidosis (Illumina),melioidosis sepsis vs healthy,29,28,Suo 3-gene (mean rank),3,0.552,0.39-0.69,0.7513
+GSE69528 sepsis/melioidosis (Illumina),melioidosis sepsis vs healthy,29,28,Suo 3-gene (published weights),3,0.787,0.65-0.91,0.0081
+GSE69528 sepsis/melioidosis (Illumina),melioidosis sepsis vs healthy,29,28,4-gene panel,4,0.353,0.22-0.50,0.0292
+GSE69528 sepsis/melioidosis (Illumina),melioidosis sepsis vs healthy,29,28,6-gene panel,6,0.357,0.22-0.50,0.0142
+GSE69528 sepsis/melioidosis (Illumina),melioidosis sepsis vs healthy,29,28,composition-residual signature,37,0.55,0.38-0.70,0.7267
+GSE69528 sepsis/melioidosis (Illumina),other sepsis vs healthy,54,28,frozen 40-gene signature,37,0.485,0.37-0.61,
+GSE69528 sepsis/melioidosis (Illumina),other sepsis vs healthy,54,28,low-neutrophil score,7,0.351,0.24-0.47,0.0346
+GSE69528 sepsis/melioidosis (Illumina),other sepsis vs healthy,54,28,Suo 3-gene (mean rank),3,0.338,0.22-0.46,0.0385
+GSE69528 sepsis/melioidosis (Illumina),other sepsis vs healthy,54,28,Suo 3-gene (published weights),3,0.401,0.28-0.53,0.218
+GSE69528 sepsis/melioidosis (Illumina),other sepsis vs healthy,54,28,4-gene panel,4,0.482,0.36-0.60,0.9521
+GSE69528 sepsis/melioidosis (Illumina),other sepsis vs healthy,54,28,6-gene panel,6,0.481,0.37-0.59,0.939
+GSE69528 sepsis/melioidosis (Illumina),other sepsis vs healthy,54,28,composition-residual signature,37,0.391,0.28-0.51,0.1458
+"GSE19491 TB, Berry 2010 (Illumina)",active TB vs healthy,61,36,frozen 40-gene signature,40,0.581,0.47-0.69,
+"GSE19491 TB, Berry 2010 (Illumina)",active TB vs healthy,61,36,low-neutrophil score,7,0.313,0.20-0.43,0.0004
+"GSE19491 TB, Berry 2010 (Illumina)",active TB vs healthy,61,36,Suo 3-gene (mean rank),3,0.828,0.73-0.90,0.0006
+"GSE19491 TB, Berry 2010 (Illumina)",active TB vs healthy,61,36,Suo 3-gene (published weights),3,0.955,0.91-0.99,0.0
+"GSE19491 TB, Berry 2010 (Illumina)",active TB vs healthy,61,36,4-gene panel,4,0.248,0.16-0.35,0.0
+"GSE19491 TB, Berry 2010 (Illumina)",active TB vs healthy,61,36,6-gene panel,6,0.288,0.19-0.39,0.0
+"GSE19491 TB, Berry 2010 (Illumina)",active TB vs healthy,61,36,composition-residual signature,39,0.708,0.59-0.81,0.0458
+"GSE107994 TB, Leicester (RNA-seq)",active TB vs healthy,53,50,frozen 40-gene signature,40,0.734,0.64-0.82,
+"GSE107994 TB, Leicester (RNA-seq)",active TB vs healthy,53,50,low-neutrophil score,7,0.434,0.32-0.55,0.0
+"GSE107994 TB, Leicester (RNA-seq)",active TB vs healthy,53,50,Suo 3-gene (mean rank),3,0.967,0.93-0.99,0.0
+"GSE107994 TB, Leicester (RNA-seq)",active TB vs healthy,53,50,4-gene panel,4,0.28,0.18-0.39,0.0
+"GSE107994 TB, Leicester (RNA-seq)",active TB vs healthy,53,50,6-gene panel,6,0.425,0.31-0.54,0.0
+"GSE107994 TB, Leicester (RNA-seq)",active TB vs healthy,53,50,composition-residual signature,39,0.937,0.89-0.98,0.0
+"GSE107991 TB, London (RNA-seq)",active TB vs healthy,21,12,frozen 40-gene signature,40,0.544,0.35-0.75,
+"GSE107991 TB, London (RNA-seq)",active TB vs healthy,21,12,low-neutrophil score,7,0.365,0.19-0.56,0.1568
+"GSE107991 TB, London (RNA-seq)",active TB vs healthy,21,12,Suo 3-gene (mean rank),3,0.778,0.58-0.94,0.0811
+"GSE107991 TB, London (RNA-seq)",active TB vs healthy,21,12,4-gene panel,4,0.167,0.05-0.32,0.0001
+"GSE107991 TB, London (RNA-seq)",active TB vs healthy,21,12,6-gene panel,6,0.278,0.12-0.46,0.0077
+"GSE107991 TB, London (RNA-seq)",active TB vs healthy,21,12,composition-residual signature,39,0.714,0.51-0.90,0.094
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",murine typhus (R. typhi) vs healthy,11,12,frozen 40-gene signature,40,0.894,0.73-1.00,
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",murine typhus (R. typhi) vs healthy,11,12,low-neutrophil score,7,0.598,0.35-0.85,0.0731
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",murine typhus (R. typhi) vs healthy,11,12,Suo 3-gene (mean rank),3,0.576,0.32-0.82,0.0404
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",murine typhus (R. typhi) vs healthy,10,12,4-gene panel,4,0.883,0.70-1.00,1.0
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",murine typhus (R. typhi) vs healthy,11,12,6-gene panel,6,0.864,0.67-1.00,0.7848
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",murine typhus (R. typhi) vs healthy,11,12,composition-residual signature,38,0.758,0.51-0.94,0.2631
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",dengue vs healthy,13,12,frozen 40-gene signature,40,0.949,0.84-1.00,
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",dengue vs healthy,13,12,low-neutrophil score,7,0.468,0.25-0.71,0.0003
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",dengue vs healthy,13,12,Suo 3-gene (mean rank),3,0.776,0.56-0.95,0.1521
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",dengue vs healthy,13,12,4-gene panel,4,0.936,0.82-1.00,0.8571
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",dengue vs healthy,13,12,6-gene panel,6,0.955,0.85-1.00,0.894
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",dengue vs healthy,13,12,composition-residual signature,38,0.564,0.32-0.81,0.0018
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",scrub typhus (O. tsutsugamushi) vs healthy,12,12,frozen 40-gene signature,40,0.979,0.92-1.00,
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",scrub typhus (O. tsutsugamushi) vs healthy,12,12,low-neutrophil score,7,0.729,0.50-0.93,0.0299
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",scrub typhus (O. tsutsugamushi) vs healthy,12,12,Suo 3-gene (mean rank),3,0.576,0.36-0.81,0.0016
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",scrub typhus (O. tsutsugamushi) vs healthy,12,12,4-gene panel,4,0.965,0.89-1.00,0.7237
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",scrub typhus (O. tsutsugamushi) vs healthy,12,12,6-gene panel,6,0.938,0.80-1.00,0.5448
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",scrub typhus (O. tsutsugamushi) vs healthy,12,12,composition-residual signature,38,0.722,0.49-0.92,0.0216
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",E. coli infection vs healthy,6,12,frozen 40-gene signature,40,0.208,0.01-0.49,
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",E. coli infection vs healthy,6,12,low-neutrophil score,7,0.639,0.33-0.90,0.0128
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",E. coli infection vs healthy,6,12,Suo 3-gene (mean rank),3,0.5,0.19-0.86,0.2102
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",E. coli infection vs healthy,6,12,4-gene panel,4,0.361,0.07-0.69,0.2222
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",E. coli infection vs healthy,6,12,6-gene panel,6,0.278,0.03-0.55,0.557
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",E. coli infection vs healthy,6,12,composition-residual signature,38,0.125,0.00-0.35,0.4873
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",enteric fever (S. Typhi) vs healthy,7,12,frozen 40-gene signature,40,0.905,0.73-1.00,
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",enteric fever (S. Typhi) vs healthy,7,12,low-neutrophil score,7,0.869,0.68-1.00,0.7034
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",enteric fever (S. Typhi) vs healthy,7,12,Suo 3-gene (mean rank),3,0.548,0.29-0.81,0.0206
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",enteric fever (S. Typhi) vs healthy,7,12,4-gene panel,4,0.964,0.87-1.00,0.4339
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",enteric fever (S. Typhi) vs healthy,7,12,6-gene panel,6,0.952,0.81-1.00,0.5747
+"GSE206829 acute febrile illness, Sri Lanka (two-colour array)",enteric fever (S. Typhi) vs healthy,7,12,composition-residual signature,38,0.893,0.70-1.00,0.8588
