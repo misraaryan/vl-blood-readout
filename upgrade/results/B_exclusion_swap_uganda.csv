@@ -1,0 +1,62 @@
+fold,signature,comparison,n_pos,n_neg,AUC,CI_95
+India held out,Uganda-excluded,India exp1 VL vs healthy,10,6,0.9,0.70-1.00
+India held out,Benin-excluded (frozen),India exp1 VL vs healthy,10,6,0.9,0.70-1.00
+India held out,Uganda-excluded,India exp2 VL vs healthy,11,10,0.982,0.91-1.00
+India held out,Benin-excluded (frozen),India exp2 VL vs healthy,11,10,0.955,0.83-1.00
+India held out,Uganda-excluded,Uganda malaria vs healthy,34,12,0.39,0.21-0.58
+India held out,Benin-excluded (frozen),Uganda malaria vs healthy,34,12,0.576,0.36-0.77
+India held out,Uganda-excluded,Benin malaria vs healthy,93,62,0.729,0.64-0.81
+India held out,Benin-excluded (frozen),Benin malaria vs healthy,93,62,0.353,0.27-0.45
+India held out,Uganda-excluded,UK TB vs healthy,40,118,0.807,0.73-0.88
+India held out,Benin-excluded (frozen),UK TB vs healthy,40,118,0.462,0.36-0.57
+India held out,Uganda-excluded,UK pneumonia vs healthy,16,118,0.474,0.31-0.64
+India held out,Benin-excluded (frozen),UK pneumonia vs healthy,16,118,0.395,0.24-0.56
+India held out,Uganda-excluded,Macedonia brucellosis vs healthy,74,31,0.822,0.74-0.90
+India held out,Benin-excluded (frozen),Macedonia brucellosis vs healthy,74,31,0.801,0.71-0.88
+India held out,Uganda-excluded,Macedonia leishmaniasis vs brucellosis,16,74,0.83,0.69-0.95
+India held out,Uganda-excluded,India pooled treated (day 30) vs healthy,22,16,0.793,0.62-0.93
+India held out,Uganda-excluded,India pooled Quantiferon+ asymptomatic vs healthy,17,16,0.478,0.28-0.69
+India held out,Uganda-excluded,India pooled DAT-high asymptomatic vs healthy,8,16,0.445,0.19-0.71
+Brazil held out,Uganda-excluded,Brazil VL vs healthy,8,15,1.0,1.00-1.00
+Brazil held out,Benin-excluded (frozen),Brazil VL vs healthy,8,15,1.0,1.00-1.00
+Brazil held out,Uganda-excluded,Uganda malaria vs healthy,34,12,0.39,0.22-0.58
+Brazil held out,Benin-excluded (frozen),Uganda malaria vs healthy,34,12,0.569,0.37-0.76
+Brazil held out,Uganda-excluded,Benin malaria vs healthy,93,62,0.681,0.59-0.76
+Brazil held out,Benin-excluded (frozen),Benin malaria vs healthy,93,62,0.337,0.25-0.42
+Brazil held out,Uganda-excluded,UK TB vs healthy,40,118,0.691,0.59-0.79
+Brazil held out,Benin-excluded (frozen),UK TB vs healthy,40,118,0.376,0.27-0.49
+Brazil held out,Uganda-excluded,UK pneumonia vs healthy,16,118,0.467,0.31-0.61
+Brazil held out,Benin-excluded (frozen),UK pneumonia vs healthy,16,118,0.341,0.19-0.50
+Brazil held out,Uganda-excluded,Macedonia brucellosis vs healthy,74,31,0.799,0.71-0.88
+Brazil held out,Benin-excluded (frozen),Macedonia brucellosis vs healthy,74,31,0.766,0.68-0.86
+Brazil held out,Uganda-excluded,Macedonia leishmaniasis vs brucellosis,16,74,0.814,0.68-0.93
+Brazil held out,Uganda-excluded,Brazil post-treatment (2-5 mo) vs healthy,8,15,0.975,0.89-1.00
+Brazil held out,Uganda-excluded,Brazil DTH+ asymptomatic vs healthy,14,15,0.638,0.42-0.85
+Macedonia held out,Uganda-excluded,Macedonia leishmaniasis vs healthy,16,31,0.907,0.75-1.00
+Macedonia held out,Benin-excluded (frozen),Macedonia leishmaniasis vs healthy,16,31,0.879,0.73-0.98
+Macedonia held out,Uganda-excluded,Uganda malaria vs healthy,34,12,0.348,0.18-0.53
+Macedonia held out,Benin-excluded (frozen),Uganda malaria vs healthy,34,12,0.554,0.34-0.77
+Macedonia held out,Uganda-excluded,Benin malaria vs healthy,93,62,0.592,0.50-0.68
+Macedonia held out,Benin-excluded (frozen),Benin malaria vs healthy,93,62,0.338,0.26-0.42
+Macedonia held out,Uganda-excluded,UK TB vs healthy,40,118,0.374,0.28-0.48
+Macedonia held out,Benin-excluded (frozen),UK TB vs healthy,40,118,0.217,0.13-0.31
+Macedonia held out,Uganda-excluded,UK pneumonia vs healthy,16,118,0.339,0.20-0.50
+Macedonia held out,Benin-excluded (frozen),UK pneumonia vs healthy,16,118,0.289,0.14-0.45
+Macedonia held out,Uganda-excluded,Macedonia brucellosis vs healthy,74,31,0.815,0.73-0.89
+Macedonia held out,Benin-excluded (frozen),Macedonia brucellosis vs healthy,74,31,0.796,0.70-0.88
+Macedonia held out,Uganda-excluded,Macedonia leishmaniasis vs brucellosis,16,74,0.725,0.57-0.88
+final (all VL cohorts),Uganda-excluded,Uganda malaria vs healthy,34,12,0.346,0.19-0.53
+final (all VL cohorts),Benin-excluded (frozen),Uganda malaria vs healthy,34,12,0.635,0.41-0.85
+final (all VL cohorts),Uganda-excluded,Benin malaria vs healthy,93,62,0.582,0.49-0.67
+final (all VL cohorts),Benin-excluded (frozen),Benin malaria vs healthy,93,62,0.339,0.25-0.42
+final (all VL cohorts),Uganda-excluded,UK TB vs healthy,40,118,0.469,0.36-0.57
+final (all VL cohorts),Benin-excluded (frozen),UK TB vs healthy,40,118,0.335,0.23-0.44
+final (all VL cohorts),Uganda-excluded,UK pneumonia vs healthy,16,118,0.374,0.23-0.53
+final (all VL cohorts),Benin-excluded (frozen),UK pneumonia vs healthy,16,118,0.328,0.18-0.48
+final (all VL cohorts),Uganda-excluded,Macedonia brucellosis vs healthy,74,31,0.822,0.74-0.89
+final (all VL cohorts),Benin-excluded (frozen),Macedonia brucellosis vs healthy,74,31,0.791,0.71-0.87
+final (all VL cohorts),Uganda-excluded,Macedonia leishmaniasis vs brucellosis,16,74,0.795,0.65-0.93
+final (all VL cohorts),Uganda-excluded,Nepal enteric fever vs healthy,31,47,0.973,0.92-1.00
+final (all VL cohorts),Uganda-excluded,Nepal culture-negative fever vs healthy,71,47,0.865,0.80-0.93
+final (all VL cohorts),Uganda-excluded,E-MTAB-8818 VL vs healthy,12,9,0.935,0.78-1.00
+final (all VL cohorts),Uganda-excluded,E-MTAB-8818 asymptomatic vs healthy,9,9,0.543,0.26-0.81
