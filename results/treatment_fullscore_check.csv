@@ -1,0 +1,15 @@
+experiment,accession,signature,measure,pairs,pairs_lower_after,median_active,median_treated,median_healthy,median_drop,median_pct_gap_recovered,wilcoxon_p_two_sided
+India1,GSE125991,final (all VL cohorts),FULL score,9,8,0.104,-0.032,-0.123,0.148,58%,0.0195
+India1,GSE125991,final (all VL cohorts),up half,9,7,0.709,0.667,0.614,0.052,45%,0.0195
+India1,GSE125991,final (all VL cohorts),down half,9,8,-0.603,-0.699,-0.744,0.095,65%,0.0195
+India1,GSE125991,n/a (marker genes),neutrophil score,9,7,-0.82,-0.899,-0.926,0.058,69%,0.0547
+India1,GSE125991,India held-out,FULL score,9,7,0.267,0.136,0.087,0.118,68%,0.0391
+India1,GSE125991,India held-out,up half,9,7,0.8,0.76,0.738,0.036,54%,0.0391
+India1,GSE125991,India held-out,down half,9,7,-0.557,-0.623,-0.652,0.079,62%,0.0547
+India2,GSE125992,final (all VL cohorts),FULL score,10,10,0.055,-0.068,-0.114,0.132,72%,0.00195
+India2,GSE125992,final (all VL cohorts),up half,10,10,0.688,0.637,0.611,0.045,65%,0.00195
+India2,GSE125992,final (all VL cohorts),down half,10,10,-0.624,-0.704,-0.731,0.085,73%,0.00195
+India2,GSE125992,n/a (marker genes),neutrophil score,10,9,-0.915,-0.943,-0.947,0.044,96%,0.00391
+India2,GSE125992,India held-out,FULL score,10,10,0.184,0.087,0.072,0.097,89%,0.00195
+India2,GSE125992,India held-out,up half,10,9,0.753,0.708,0.706,0.03,69%,0.00391
+India2,GSE125992,India held-out,down half,10,10,-0.556,-0.618,-0.636,0.06,78%,0.00195

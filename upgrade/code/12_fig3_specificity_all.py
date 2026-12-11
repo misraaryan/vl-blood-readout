@@ -1,7 +1,7 @@
-"""Fig. 4 of the paper: directional AUC (95% CI) vs each study's own healthy controls, for the malaria-excluded
+"""Fig. 3 of the paper: directional AUC (95% CI) vs each study's own healthy controls, for the malaria-excluded
 signature, the low-neutrophil score and the Suo 3-gene score (unweighted), across all comparison conditions.
 Reads results/specificity_all_comparison_diseases.csv, results/suo3_baseline_comparison.csv and
-upgrade/results/E_new_mimic_cohorts.csv. Writes upgrade/results/fig4_specificity_all_conditions.png."""
+upgrade/results/E_new_mimic_cohorts.csv. Writes upgrade/results/fig3_specificity_all_conditions.png."""
 import os, csv, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -65,4 +65,4 @@ ax.axvline(0.5, color="0.4", ls="--", lw=0.6); ax.set_xlim(0, 1.02); ax.set_ylim
 ax.set_xlabel("Directional AUC vs own healthy controls\n(higher = more VL-like)")
 h = [Line2D([], [], color=c, marker="o", ms=3, lw=1, label=l) for l, c in (("Malaria-excluded signature", BLUE), ("Low-neutrophil score", GREY), ("Suo 3-gene score", ORANGE))]
 ax.legend(handles=h, loc="upper center", bbox_to_anchor=(0.3, -0.115), ncol=1, frameon=False, fontsize=7)
-fig.savefig(os.path.join(U, "fig4_specificity_all_conditions.png"), dpi=600, bbox_inches="tight", pad_inches=0.03)
+fig.savefig(os.path.join(U, "fig3_specificity_all_conditions.png"), dpi=600, bbox_inches="tight", pad_inches=0.03)

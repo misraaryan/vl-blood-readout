@@ -2,16 +2,16 @@
 
 Code and results for the paper:
 
-**A Transferable Whole-Blood Readout of Visceral Leishmaniasis Disease State, and Its Limits of Specificity Across Thirteen Other Conditions**
+**A Whole-Blood Gene Signature of Active Visceral Leishmaniasis: Cross-Continent Validation and Specificity Limits**
 Aryan Misra and Yasha Hasija, Department of Biotechnology, Delhi Technological University (2026).
 
-The study asks whether a simple rank-based whole-blood score for visceral leishmaniasis (VL) transfers across cohorts, platforms and continents. Twenty up- and 20 down-regulated genes were selected that change consistently in VL from India, Brazil and North Macedonia but not in Beninese childhood malaria. The score is the mean within-sample percentile rank of the up genes minus that of the down genes, so it has no trained weights. It was validated by leave-one-cohort-out (LOCO), in an independent Brazilian RNA-seq cohort (E-MTAB-8818), against six comparison diseases, and against a low-neutrophil marker score and a published three-gene score (IFNG, GBP5, MX2).
+The study asks whether a simple rank-based whole-blood score for visceral leishmaniasis (VL) transfers across cohorts, platforms and continents. Twenty up- and 20 down-regulated genes were selected that change consistently in VL from India, Brazil and North Macedonia but not in Beninese childhood malaria. The score is the mean within-sample percentile rank of the up genes minus that of the down genes, so it has no trained weights. It was validated by leave-one-cohort-out (LOCO), in an independent Brazilian RNA-seq cohort (E-MTAB-8818), against 13 other conditions, and against a low-neutrophil marker score and a published three-gene score (IFNG, GBP5, MX2).
 
 ## Main result
 
-Directional AUC against each study's own healthy controls (higher = more VL-like), range across LOCO folds:
+Directional AUC against each study's own healthy controls (higher = more VL-like), range across LOCO folds. The paper reports these values in the text and Fig. 1; this table gives the full ranges.
 
-| Test | Generic signature | Malaria-excluded signature |
+| Test | VL-only comparator | Malaria-excluded signature |
 |---|---|---|
 | Held-out VL vs healthy | 0.92 to 1.00 | 0.88 to 1.00 |
 | Uganda malaria | 0.85 to 0.92 | 0.55 to 0.58 |
@@ -25,11 +25,17 @@ Independent cohort E-MTAB-8818 (12 active VL, 9 asymptomatic, 9 healthy; never u
 - **Disease state:** asymptomatic infection scores like health, and Indian patients' scores fall after treatment (Wilcoxon p = 0.039 and 0.002). The treatment response did not replicate in Sudan (p = 0.57).
 - **Limits:** the score does not separate VL from brucellosis or from enteric fever in Nepal (0.91 vs healthy), and much of its signal tracks relative neutropenia. It is a transferable readout of VL disease state, not a VL-specific test. The robustness analyses below add that it is also high in dengue, scrub and murine typhus and a second enteric fever cohort, and stays low in neutrophilic bacterial infection.
 
-Full tables are in `results/`, and the paper's Supplementary Material is `results/Supplementary_Material.xlsx`. The 40 signature genes, with their direction and per-cohort Welch t on ranks, are in `results/final_signature_genes.csv`.
+Full tables are in `results/`; `results/Supplementary_Material.xlsx` collects them in one workbook (its README sheet maps each sheet to the paper). The paper has no separate supplement and points to this repository. The 40 signature genes, with their direction and per-cohort Welch t on ranks, are in `results/final_signature_genes.csv`.
 
 ## Robustness analyses
 
 Further robustness tests, whose plan (`upgrade/00_analysis_plan.md`) was specified and committed on 10 December 2026 before they were run but after the original results were known, are in [`upgrade/`](upgrade/README.md): genes chosen after removing cell composition, a swap of the malaria exclusion and test cohorts, power for the asymptomatic groups, 4- and 6-gene panels, nine more comparison conditions (dengue, scrub and murine typhus, enteric fever, E. coli, bacterial sepsis, three TB cohorts), and paired tests against the Suo 3-gene score and a neutrophil score. They include results that limit the main claim. In particular, the readout is not specific against dengue or rickettsial fevers.
+
+## Labels in the result tables
+
+Some frozen result tables (`loco_results.csv`, the Sudan, Nepal and `ml_*` tables) use historical column labels: "Generic" is the VL-only comparator, and "VL-specific" is the malaria-excluded signature. The label does not mean the score is specific to VL; the paper shows it is not. The tables were left unchanged so they match the frozen analysis.
+
+The `ml_*` tables and the matching workbook sheets are earlier machine-learning checks that are not part of the paper.
 
 ## Repository layout
 
@@ -55,18 +61,29 @@ Download the public inputs as described in `data/README.md` and set the environm
 | Core: percentile ranks, Welch t, gene selection, score, LOCO, bootstrap AUC | `vlcore.py` (loaded through `vlcore_wrapper.py`) | used by the scripts below |
 | Published three-gene baseline vs the signature | `02_suo3_baseline.py` | `suo3_baseline_comparison.csv` |
 | External validation in E-MTAB-8818 | `03_emtab8818_external.py` | `emtab8818_external_validation.csv` |
-| Figures 2 and 3 | `04_paper_figures.py` | `paper_figures/` |
-| Figure 4 (all comparison conditions) | `upgrade/code/12_fig4_specificity_all.py` | `paper_figures/fig4_specificity_all_conditions.png` |
+| Paper Figs. 1 and 2 (LOCO AUCs; treated and asymptomatic scores) | `04_paper_figures.py` | `paper_figures/fig1_loco_auc.png`, `fig2_treated_asymptomatic.png` |
+| All 13 comparison conditions (not in the 6-page paper; the values are in its Table II) | `upgrade/code/12_fig3_specificity_all.py` | `paper_figures/fig3_specificity_all_conditions.png` |
+| Local-calibration simulation and logistic regression vs the neutrophil score | `05_local_calibration_and_logistic.py` (cells extracted from the frozen analysis notebook) | `local_calibration_simulation.csv`, `incremental_value_vs_neutrophil.csv`, `incremental_value_lrt_and_normal_neutrophil_cases.csv` |
+| Paired treatment check of the full score (India, day 0 vs day 30) | `06_treatment_fullscore_check.py` | `treatment_fullscore_check.csv` |
 
-`02_suo3_baseline.py` first re-derives the frozen LOCO values (India exp. 1 0.900, Macedonia 0.879) and the final 40-gene list, and stops if they do not match. All random steps use seed 0; bootstrap CIs use 1,000 resamples.
+`02_suo3_baseline.py` first re-derives the frozen LOCO values (India exp. 1 0.900, Macedonia 0.879) and the final 40-gene list, and stops if they do not match. Random steps use seed 0, except the local-calibration simulation (seed 42); bootstrap CIs use 1,000 resamples (2,000 for the logistic-regression AUC differences).
 
 ## Data sources
 
 - GSE125991, GSE125992 (India VL): Fakiola M. et al., PLoS Negl. Trop. Dis. 13:e0007673 (2019), doi:10.1371/journal.pntd.0007673
 - GSE77528 (Brazil VL): Gardinassi L. G. et al., PLoS Negl. Trop. Dis. 10:e0005123 (2016), doi:10.1371/journal.pntd.0005123
-- GSE69597 (North Macedonia leishmaniasis and brucellosis), GSE34404 (Benin malaria), GSE117613 (Uganda malaria), GSE42834 (UK tuberculosis and pneumonia), GSE113866 (Nepal enteric fever), GSE95625 (Sudan VL before and after treatment): NCBI GEO
-- GSE51808 (dengue), GSE206829 (Sri Lanka acute febrile illness), GSE54514 and GSE69528 (sepsis, melioidosis), GSE19491, GSE107994, GSE107991 (tuberculosis): NCBI GEO, used in the robustness analyses
-- E-MTAB-8818 (Brazil, Sergipe): ArrayExpress; gene counts from Expression Atlas
+- GSE69597 (North Macedonia leishmaniasis and brucellosis): NCBI GEO, no linked publication found
+- GSE34404 (Benin malaria): Idaghdour Y. et al., PNAS 109:16786 (2012)
+- GSE117613 (Uganda malaria): Nallandhighal S. et al., J. Infect. Dis. 219:154 (2019)
+- GSE42834 (UK tuberculosis and pneumonia): Bloom C. I. et al., PLoS One 8:e70630 (2013)
+- GSE113866 (Nepal enteric and culture-negative fever): Blohmke C. J. et al., EMBO Mol. Med. 11:e10431 (2019)
+- GSE95625 (Sudan VL before and after treatment): Salih M. A. M. et al., Parasite Immunol. 39:e12431 (2017)
+- GSE51808 (dengue, dengue haemorrhagic fever): Kwissa M. et al., Cell Host Microbe 16:115 (2014), doi:10.1016/j.chom.2014.06.001
+- GSE54514 (sepsis): Parnell G. P. et al., Shock 40:166 (2013)
+- GSE19491 (tuberculosis): Berry M. P. R. et al., Nature 466:973 (2010)
+- GSE107994, GSE107991 (tuberculosis): Singhania A. et al., Nat. Commun. 9:2308 (2018)
+- GSE206829 (Sri Lanka acute febrile illness) and GSE69528 (sepsis, melioidosis): NCBI GEO, no linked publication
+- E-MTAB-8818 (Brazil, Sergipe): ArrayExpress (submitter R. P. Almeida), no linked publication; gene counts from Expression Atlas. Same Sergipe group as Maruyama et al. 2022 (E-MTAB-11047), which is a different dataset
 - Three-gene baseline: Suo T. et al., Front. Cell. Infect. Microbiol. 16:1924856 (2026), doi:10.3389/fcimb.2026.1924856
 
 ## License

@@ -58,7 +58,7 @@ Deviations from the plan:
 
 ## Figure
 
-`code/12_fig4_specificity_all.py` draws `results/fig4_specificity_all_conditions.png` (Fig. 4 of the paper): directional AUC (95% CI) of the signature, the low-neutrophil score and the Suo 3-gene score for every comparison condition.
+`code/12_fig3_specificity_all.py` draws `results/fig3_specificity_all_conditions.png` (Fig. 3 of the paper; also copied to `results/paper_figures/`): directional AUC (95% CI) of the signature, the low-neutrophil score and the Suo 3-gene score for every comparison condition.
 
 ## Multiple testing
 
