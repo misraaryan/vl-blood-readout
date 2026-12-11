@@ -62,7 +62,7 @@ Download the public inputs as described in `data/README.md` and set the environm
 | Published three-gene baseline vs the signature | `02_suo3_baseline.py` | `suo3_baseline_comparison.csv` |
 | External validation in E-MTAB-8818 | `03_emtab8818_external.py` | `emtab8818_external_validation.csv` |
 | Paper Figs. 1 and 2 (LOCO AUCs; treated and asymptomatic scores, from `treated_asymptomatic_sample_scores.csv`) | `04_paper_figures.py` | `paper_figures/fig1_loco_auc.png`, `fig2_treated_asymptomatic.png` |
-| All 13 comparison conditions (not in the 6-page paper; the values are in its Table II) | `upgrade/code/12_fig3_specificity_all.py` | `paper_figures/fig3_specificity_all_conditions.png` |
+| Paper Fig. 3 (all 13 comparison conditions, forest plot) | `07_paper_fig3_forest.py` | `paper_figures/fig3_specificity_all_conditions.png` |
 | Local-calibration simulation and logistic regression vs the neutrophil score | `05_local_calibration_and_logistic.py` (cells extracted from the frozen analysis notebook) | `local_calibration_simulation.csv`, `incremental_value_vs_neutrophil.csv`, `incremental_value_lrt_and_normal_neutrophil_cases.csv` |
 | Paired treatment check of the full score (India, day 0 vs day 30) | `06_treatment_fullscore_check.py` | `treatment_fullscore_check.csv` |
 

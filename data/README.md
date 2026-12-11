@@ -24,7 +24,7 @@ data/
 | GSE95625 | GEO | Sudan VL before and after sodium stibogluconate (Affymetrix HuGene 1.0 ST) | Salih et al. 2017, Parasite Immunol |
 | E-MTAB-8818 | ArrayExpress / Expression Atlas | Brazil (Sergipe) active VL, asymptomatic and healthy (RNA-seq) | – (no linked publication; submitted by R. P. Almeida, same Sergipe group as Maruyama et al. 2022, which is E-MTAB-11047) |
 
-Further comparison cohorts used in the robustness analyses (`upgrade/`) and in the paper's Table II:
+Further comparison cohorts used in the robustness analyses (`upgrade/`) and in the paper's Fig. 3:
 
 | Accession | Source | Content | Source study |
 |---|---|---|---|
