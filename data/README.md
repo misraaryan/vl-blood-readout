@@ -12,17 +12,17 @@ data/
     expression_atlas/E-MTAB-8818-raw-counts.tsv   from Expression Atlas
 ```
 
-| Accession | Source | Content |
-|---|---|---|
-| GSE125991, GSE125992 | GEO | India VL, experiments 1 and 2 (Illumina HT-12 v4), with treated and asymptomatic groups |
-| GSE77528 | GEO | Brazil VL (Illumina HT-12 v4), with treated and DTH-positive asymptomatic groups |
-| GSE69597 | GEO | North Macedonia leishmaniasis and brucellosis (RNA-seq) |
-| GSE34404 | GEO | Benin childhood malaria (gene-exclusion cohort only) |
-| GSE117613 | GEO | Uganda severe childhood malaria |
-| GSE42834 | GEO | UK tuberculosis and pneumonia |
-| GSE113866 | GEO | Nepal enteric fever and culture-negative fever |
-| GSE95625 | GEO | Sudan VL before and after sodium stibogluconate (Affymetrix HuGene 1.0 ST) |
-| E-MTAB-8818 | ArrayExpress / Expression Atlas | Brazil (Sergipe) active VL, asymptomatic and healthy (RNA-seq) |
+| Accession | Source | Content | Source study |
+|---|---|---|---|
+| GSE125991, GSE125992 | GEO | India VL, experiments 1 and 2 (Illumina HT-12 v4), with treated and asymptomatic groups | Fakiola et al. 2019, PLoS NTD |
+| GSE77528 | GEO | Brazil VL (Illumina HT-12 v4), with treated and DTH-positive asymptomatic groups | Gardinassi et al. 2016, PLoS NTD |
+| GSE69597 | GEO | North Macedonia leishmaniasis and brucellosis (RNA-seq) | – |
+| GSE34404 | GEO | Benin childhood malaria (gene-exclusion cohort only) | Idaghdour et al. 2012, PNAS |
+| GSE117613 | GEO | Uganda severe childhood malaria | Nallandhighal et al. 2019, J Infect Dis |
+| GSE42834 | GEO | UK tuberculosis and pneumonia | Bloom et al. 2013, PLoS One |
+| GSE113866 | GEO | Nepal enteric fever and culture-negative fever | Blohmke et al. 2019, EMBO Mol Med |
+| GSE95625 | GEO | Sudan VL before and after sodium stibogluconate (Affymetrix HuGene 1.0 ST) | Salih et al. 2017, Parasite Immunol |
+| E-MTAB-8818 | ArrayExpress / Expression Atlas | Brazil (Sergipe) active VL, asymptomatic and healthy (RNA-seq) | Maruyama et al. 2022, Front Immunol (same Sergipe cohort) |
 
 Pre-processing: Illumina probes mapped to symbols with the GPL10558 annotation and averaged per gene; GSE34404 log2-transformed; RNA-seq counts summed per HGNC symbol, filtered to CPM > 1 in more than half of the samples, and transformed to log2(CPM + 1). All cohorts are restricted to a common universe of 8,895 genes and converted to within-sample percentile ranks, with no cross-dataset batch correction.
 
