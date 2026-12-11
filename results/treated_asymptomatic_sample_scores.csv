@@ -1,0 +1,130 @@
+cohort,group,score
+India,healthy,0.1007307476110173
+India,healthy,0.11701517706576703
+India,healthy,0.07913434513771789
+India,healthy,0.09556492411467121
+India,healthy,0.015609893198425984
+India,healthy,0.03574480044969086
+India,healthy,-0.05474423833614395
+India,healthy,0.039111860595840375
+India,healthy,-0.016854974704890502
+India,healthy,0.05071950534007852
+India,healthy,0.13755480607082615
+India,healthy,0.11481169196177621
+India,healthy,0.10618324901630127
+India,healthy,0.09258010118043836
+India,healthy,-0.0766441821247893
+India,healthy,0.11105115233277119
+India,active VL,0.22623383923552554
+India,active VL,-0.04760539629005045
+India,active VL,0.27340640809443517
+India,active VL,0.27177065767285
+India,active VL,0.2789151208544126
+India,active VL,0.2854581225407533
+India,active VL,0.2665711073636874
+India,active VL,0.2080607082630691
+India,active VL,0.27415964024732986
+India,active VL,0.16359190556492387
+India,active VL,0.15422709387296218
+India,active VL,0.22383361439010696
+India,active VL,0.09034288926363132
+India,active VL,0.22966273187183817
+India,active VL,0.25334457560427204
+India,active VL,0.16551714446318144
+India,active VL,0.21094997189432263
+India,active VL,0.2506351883080381
+India,active VL,0.17041596402473302
+India,active VL,0.18025857223159092
+India,active VL,0.18823496346261936
+India,treated (day 30),0.2592804946599214
+India,treated (day 30),0.044182124789207466
+India,treated (day 30),0.13613827993254624
+India,treated (day 30),0.13740303541315335
+India,treated (day 30),0.13474985947161322
+India,treated (day 30),0.1678302417088252
+India,treated (day 30),0.17903316469926933
+India,treated (day 30),0.08996627318718398
+India,treated (day 30),0.11527262507026415
+India,treated (day 30),0.1300899381675098
+India,treated (day 30),0.11849915682967971
+India,treated (day 30),0.13166385609893205
+India,treated (day 30),0.01145025295109614
+India,treated (day 30),0.053074761101742585
+India,treated (day 30),0.14498594716132662
+India,treated (day 30),0.03897133220910609
+India,treated (day 30),0.0988926363125352
+India,treated (day 30),0.10996065205171446
+India,treated (day 30),0.232776840921866
+India,treated (day 30),0.04134345137717843
+India,treated (day 30),0.13853850477796514
+India,treated (day 30),0.06451377178189999
+India,Quantiferon+ asymptomatic,0.04949971894322647
+India,Quantiferon+ asymptomatic,0.020652051714446396
+India,Quantiferon+ asymptomatic,0.047105115233276984
+India,Quantiferon+ asymptomatic,0.03835862844294535
+India,Quantiferon+ asymptomatic,0.08219224283305226
+India,Quantiferon+ asymptomatic,0.02773468240584609
+India,Quantiferon+ asymptomatic,0.12857223159078135
+India,Quantiferon+ asymptomatic,0.022889263631253542
+India,Quantiferon+ asymptomatic,0.031051152332771226
+India,Quantiferon+ asymptomatic,0.08149522203485104
+India,Quantiferon+ asymptomatic,0.0541315345699831
+India,Quantiferon+ asymptomatic,0.049207419898819715
+India,Quantiferon+ asymptomatic,0.1155874086565486
+India,Quantiferon+ asymptomatic,0.00269252388982566
+India,Quantiferon+ asymptomatic,0.08643057897695339
+India,Quantiferon+ asymptomatic,-0.013142214727374868
+India,Quantiferon+ asymptomatic,0.19065205171444655
+India,DAT-high asymptomatic,0.04265317594154028
+India,DAT-high asymptomatic,0.020202360876897085
+India,DAT-high asymptomatic,0.032484541877459305
+India,DAT-high asymptomatic,0.029353569421023074
+India,DAT-high asymptomatic,0.23214727374929744
+India,DAT-high asymptomatic,0.1015682967959527
+India,DAT-high asymptomatic,0.03756604834176491
+India,DAT-high asymptomatic,0.039657110736368684
+Brazil,healthy,-0.0651826869027543
+Brazil,healthy,-0.056807195053400594
+Brazil,healthy,-0.030682967959527963
+Brazil,healthy,-0.031787521079257974
+Brazil,healthy,-0.10942102304665524
+Brazil,healthy,-0.09577571669477225
+Brazil,healthy,-0.0760820685778526
+Brazil,healthy,-0.08165261382799327
+Brazil,healthy,-0.06688589094997188
+Brazil,healthy,-0.07347667228780219
+Brazil,healthy,-0.10225688589094983
+Brazil,healthy,-0.03216132658797077
+Brazil,healthy,-0.06215851602023603
+Brazil,healthy,-0.08112984822934233
+Brazil,healthy,-0.07598088813940418
+Brazil,active VL,0.2202332771219786
+Brazil,active VL,0.2510483417650365
+Brazil,active VL,0.10119168071950524
+Brazil,active VL,0.1939938167509837
+Brazil,active VL,0.15861439010680156
+Brazil,active VL,0.3207448004496909
+Brazil,active VL,0.10420179876335023
+Brazil,active VL,0.25320123664980315
+Brazil,post-treatment (2-5 mo),0.00916807195053393
+Brazil,post-treatment (2-5 mo),0.0896514896008993
+Brazil,post-treatment (2-5 mo),0.10629005059021901
+Brazil,post-treatment (2-5 mo),0.07450815064643046
+Brazil,post-treatment (2-5 mo),0.015168634064080755
+Brazil,post-treatment (2-5 mo),0.034853850477796544
+Brazil,post-treatment (2-5 mo),0.07736087689713311
+Brazil,post-treatment (2-5 mo),0.012015177065767157
+Brazil,DTH+ asymptomatic,-0.07786958965711077
+Brazil,DTH+ asymptomatic,-0.04019673974142757
+Brazil,DTH+ asymptomatic,-0.030087127599775054
+Brazil,DTH+ asymptomatic,-0.07031197301854974
+Brazil,DTH+ asymptomatic,-0.0803906689151207
+Brazil,DTH+ asymptomatic,-0.06603991006183241
+Brazil,DTH+ asymptomatic,-0.04197582911748177
+Brazil,DTH+ asymptomatic,-0.09485385047779638
+Brazil,DTH+ asymptomatic,-0.057009555930297995
+Brazil,DTH+ asymptomatic,-0.08189151208544132
+Brazil,DTH+ asymptomatic,-0.14722315907813377
+Brazil,DTH+ asymptomatic,-0.05032040472175359
+Brazil,DTH+ asymptomatic,-0.08107082630691409
+Brazil,DTH+ asymptomatic,-0.030297920179876425
