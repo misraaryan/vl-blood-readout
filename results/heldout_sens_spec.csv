@@ -1,0 +1,11 @@
+fold,comparison,rule,cutoff,train_J,n_VL,n_healthy,AUC,AUC_CI,sens,sens_pct,sens_CI,spec,spec_pct,spec_CI,note
+India held out,India exp. 1,Youden midpoint (primary),-0.3877,0.589,10,6,0.9,0.70-1.00,10/10,100.0,72-100,0/6,0.0,0-39,
+India held out,India exp. 1,95th pct of training controls,0.1468,0.589,10,6,0.9,0.70-1.00,9/10,90.0,60-98,6/6,100.0,61-100,
+India held out,India exp. 2,Youden midpoint (primary),-0.3877,0.589,11,10,0.955,0.83-1.00,11/11,100.0,74-100,0/10,0.0,0-28,
+India held out,India exp. 2,95th pct of training controls,0.1468,0.589,11,10,0.955,0.83-1.00,10/11,90.9,62-98,10/10,100.0,72-100,
+Brazil held out,Brazil (Teresina),Youden midpoint (primary),-0.0722,0.811,8,15,1.0,1.00-1.00,8/8,100.0,68-100,8/15,53.3,30-75,
+Brazil held out,Brazil (Teresina),95th pct of training controls,-0.0998,0.811,8,15,1.0,1.00-1.00,8/8,100.0,68-100,2/15,13.3,4-38,
+Macedonia held out,N. Macedonia,Youden midpoint (primary),-0.0711,0.933,16,31,0.879,0.72-0.99,0/16,0.0,0-19,31/31,100.0,89-100,
+Macedonia held out,N. Macedonia,95th pct of training controls,-0.0867,0.933,16,31,0.879,0.72-0.99,0/16,0.0,0-19,31/31,100.0,89-100,
+final (all VL cohorts); external,Brazil (Sergipe)*,Youden midpoint (primary),-0.0536,0.622,12,9,0.972,0.89-1.00,6/12,50.0,25-75,9/9,100.0,70-100,asymptomatic called VL-like: 0/9; genes present 18+19
+final (all VL cohorts); external,Brazil (Sergipe)*,95th pct of training controls,-0.0894,0.622,12,9,0.972,0.89-1.00,6/12,50.0,25-75,9/9,100.0,70-100,asymptomatic called VL-like: 0/9; genes present 18+19

@@ -27,6 +27,16 @@ Independent cohort E-MTAB-8818 (12 active VL, 9 asymptomatic, 9 healthy; never u
 
 Full tables are in `results/`; `results/Supplementary_Material.xlsx` collects them in one workbook (its README sheet maps each sheet to the paper). The paper has no separate supplement and points to this repository. The 40 signature genes, with their direction and per-cohort Welch t on ranks, are in `results/final_signature_genes.csv`.
 
+## Revision of 12 December 2026
+
+The paper was restructured around one primary objective (does the predefined score separate active VL from healthy controls in cohorts, regions and platforms it was not built on?). Three analyses were added:
+
+- **Sensitivity and specificity at a cutoff fixed on training cohorts** (`code/14_heldout_sens_spec_fig1.py`, `results/heldout_sens_spec.csv`, paper Table II and Fig. 1). In each LOCO fold the cutoff maximising Youden's index on the pooled training scores was applied unchanged to the held-out cohort. The ranking transferred but an absolute cutoff did not: India 10/10 and 11/11 sensitivity with 0% specificity; North Macedonia 0/16 sensitivity with 100% specificity; Teresina 8/8 and 8/15; Sergipe 6/12 and 9/9. Score baselines differ between cohorts, most strongly between platforms.
+- **Malaria AUC reconciliation** (`code/15_malaria_reconciliation.py`, `results/malaria_reconciliation.csv`). The Uganda values 0.554 to 0.576 (fold-specific gene sets) and 0.635 (final gene set) come from the same data and controls scored with different gene sets.
+- **E-MTAB-8818 batch check** (`code/16_emtab8818_batch_check.py`, `results/emtab8818_batch_check.csv`). All nine asymptomatic samples were deposited later, but submitted file names show one sequencing run holding 6 VL, 7 asymptomatic and 5 healthy samples. Within that run, VL vs asymptomatic AUC was 0.905 and asymptomatic vs healthy 0.629. Batches are inferred from file names.
+
+Paper figures after the revision: Fig. 1 = `results/paper_figures/fig1_heldout_summary.pdf` (score distributions and ROC curves for every held-out and external cohort); Fig. 2 = the forest plot of 13 comparison conditions (`fig3_specificity_all_conditions.png`). The logistic-regression comparison, the four-gene subset and the five-control local calibration are no longer in the paper; their tables stay here.
+
 ## Robustness analyses
 
 Further robustness tests, whose plan (`upgrade/00_analysis_plan.md`) was specified and committed on 10 December 2026 before they were run but after the original results were known, are in [`upgrade/`](upgrade/README.md): genes chosen after removing cell composition, a swap of the malaria exclusion and test cohorts, power for the asymptomatic groups, 4- and 6-gene panels, nine more comparison conditions (dengue, scrub and murine typhus, enteric fever, E. coli, bacterial sepsis, three TB cohorts), and paired tests against the Suo 3-gene score and a neutrophil score. They include results that limit the main claim. In particular, the readout is not specific against dengue or rickettsial fevers.

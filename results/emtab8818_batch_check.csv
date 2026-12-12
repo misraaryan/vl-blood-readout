@@ -1,0 +1,12 @@
+batch,comparison,n_pos,n_neg,AUC,CI
+all,VL vs healthy,12,9,0.972,0.89-1.00
+all,asymptomatic vs healthy,9,9,0.556,0.26-0.85
+all,VL vs asymptomatic,12,9,0.954,0.82-1.00
+run A only,VL vs healthy,6,5,0.933,0.71-1.00
+run A only,asymptomatic vs healthy,7,5,0.629,0.28-0.97
+run A only,VL vs asymptomatic,6,7,0.905,0.65-1.00
+run B only,VL vs healthy,6,4,1.0,1.00-1.00
+run B only,asymptomatic vs healthy,2,4,0.375,0.00-1.00
+run B only,VL vs asymptomatic,6,2,1.0,1.00-1.00
+run A vs run B,healthy: run A vs run B (0.5 = no batch shift),5,4,0.6,0.17-1.00
+run A vs run B,active VL: run A vs run B (0.5 = no batch shift),6,6,0.222,0.00-0.56
