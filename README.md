@@ -22,7 +22,7 @@ Directional AUC against each study's own healthy controls (higher = more VL-like
 
 Independent cohort E-MTAB-8818 (12 active VL, 9 asymptomatic, 9 healthy; never used for selection): VL vs healthy 0.972 (0.89 to 1.00), asymptomatic vs healthy 0.556 (0.26 to 0.85).
 
-- **Disease state:** asymptomatic infection scores like health, and Indian patients' scores fall after treatment (Wilcoxon p = 0.039 and 0.002). The treatment response did not replicate in Sudan (p = 0.57).
+- **Disease state:** asymptomatic infection scores like health, and Indian patients' scores fall after treatment (Wilcoxon p = 0.039 and 0.002). The treatment response did not replicate in Sudan (p = 0.57), but the Sudanese samples (GSE95625) are lymph node aspirates, not whole blood (Salih et al. 2017), so this is not a valid test of a blood score.
 - **Limits:** the score does not separate VL from brucellosis or from enteric fever in Nepal (0.91 vs healthy), and much of its signal tracks relative neutropenia. It is a transferable readout of VL disease state, not a VL-specific test. The robustness analyses below add that it is also high in dengue, scrub and murine typhus and a second enteric fever cohort, and stays low in neutrophilic bacterial infection.
 
 Full tables are in `results/`; `results/Supplementary_Material.xlsx` collects them in one workbook (its README sheet maps each sheet to the paper). The paper has no separate supplement and points to this repository. The 40 signature genes, with their direction and per-cohort Welch t on ranks, are in `results/final_signature_genes.csv`.
@@ -87,7 +87,7 @@ Download the public inputs as described in `data/README.md` and set the environm
 - GSE117613 (Uganda malaria): Nallandhighal S. et al., J. Infect. Dis. 219:154 (2019)
 - GSE42834 (UK tuberculosis and pneumonia): Bloom C. I. et al., PLoS One 8:e70630 (2013)
 - GSE113866 (Nepal enteric and culture-negative fever): Blohmke C. J. et al., EMBO Mol. Med. 11:e10431 (2019)
-- GSE95625 (Sudan VL before and after treatment): Salih M. A. M. et al., Parasite Immunol. 39:e12431 (2017)
+- GSE95625 (Sudan VL before and after treatment; lymph node aspirates, not blood): Salih M. A. M. et al., Parasite Immunol. 39:e12431 (2017)
 - GSE51808 (dengue, dengue haemorrhagic fever): Kwissa M. et al., Cell Host Microbe 16:115 (2014), doi:10.1016/j.chom.2014.06.001
 - GSE54514 (sepsis): Parnell G. P. et al., Shock 40:166 (2013)
 - GSE19491 (tuberculosis): Berry M. P. R. et al., Nature 466:973 (2010)
