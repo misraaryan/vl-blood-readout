@@ -26,8 +26,8 @@ for key, lab, sk, grp in frozen:
     s = suo[sk]; lo, hi = rng(s["suo3_CI"])
     rows.append((grp, lab, {"sig": v["VL signature"], "neu": v["Low-neutrophil score"], "suo": (float(s["suo3_AUC"]), lo, hi)}))
 E = list(csv.DictReader(open(os.path.join(U, "E_new_mimic_cohorts.csv"))))
-new = [("GSE51808", "dengue fever vs healthy", "Dengue fever, Venezuela (18)", "fever"),
-       ("GSE51808", "dengue haemorrhagic fever vs healthy", "Dengue haem. fever, Venezuela (10)", "fever"),
+new = [("GSE51808", "dengue fever vs healthy", "Dengue fever, Thailand (18)", "fever"),
+       ("GSE51808", "dengue haemorrhagic fever vs healthy", "Dengue haem. fever, Thailand (10)", "fever"),
        ("GSE206829", "dengue vs healthy", "Dengue, Sri Lanka (13)", "fever"),
        ("GSE206829", "scrub typhus (O. tsutsugamushi) vs healthy", "Scrub typhus, Sri Lanka (12)", "fever"),
        ("GSE206829", "murine typhus (R. typhi) vs healthy", "Murine typhus, Sri Lanka (11)", "fever"),

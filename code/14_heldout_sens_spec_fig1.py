@@ -85,19 +85,19 @@ pd.set_option("display.width", 250); print(T.drop(columns=["fold"]).to_string(in
 plt.rcParams.update({"font.family": "serif", "font.serif": ["Liberation Serif", "Times New Roman", "DejaVu Serif"], "font.size": 7.5,
                      "axes.spines.top": False, "axes.spines.right": False, "axes.linewidth": 0.6})
 BLUE, GREY, INK = "#1f5aa6", "#8c8c8c", "#333333"
-fig, (ax, bx) = plt.subplots(1, 2, figsize=(7.16, 2.35), gridspec_kw=dict(width_ratios=[1.7, 1]))
+fig, (ax, bx) = plt.subplots(1, 2, figsize=(7.16, 2.0), gridspec_kw=dict(width_ratios=[1.62, 1]))
 rng = np.random.default_rng(1)
 for i, (k, cs, hs, c) in enumerate(plot):
     for off, v, col in ((-0.18, hs, GREY), (0.18, cs, BLUE)):
         ax.scatter(i + off + rng.uniform(-0.07, 0.07, len(v)), v, s=9, color=col, edgecolor="white", linewidth=0.3, zorder=3)
         ax.plot([i + off - 0.13, i + off + 0.13], [np.median(v)] * 2, color=INK, lw=1.2, zorder=4)
     ax.plot([i - 0.38, i + 0.38], [c, c], color=INK, ls=(0, (3, 2)), lw=0.8, zorder=2)
-ax.set_xticks(range(len(plot))); ax.set_xticklabels([NAME[k] for k, *_ in plot])
+ax.set_xticks(range(len(plot))); ax.set_xticklabels([NAME[k].replace(" (", "\n(").replace("exp. ", "\nexp. ").replace("N. Mac", "North\nMac") for k, *_ in plot], linespacing=0.95)
 ax.set_ylabel("Signature score (higher = more VL-like)"); ax.axhline(0, color="0.85", lw=0.5, zorder=1)
 from matplotlib.lines import Line2D
 ax.legend(handles=[Line2D([], [], marker="o", ls="none", color=GREY, ms=4, label="Healthy"), Line2D([], [], marker="o", ls="none", color=BLUE, ms=4, label="Active VL"),
-                   Line2D([], [], color=INK, ls=(0, (3, 2)), lw=0.8, label="Cutoff fixed on training cohorts")],
-          frameon=False, loc="upper left", fontsize=6.5, ncol=3, bbox_to_anchor=(0, 1.12))
+                   Line2D([], [], color=INK, ls=(0, (3, 2)), lw=0.8, label="Cut-off from training groups")],
+          frameon=False, loc="upper left", fontsize=7, ncol=3, bbox_to_anchor=(0, 1.13))
 ax.set_title("(a)", loc="left", fontsize=8, x=-0.09, y=1.02)
 styles = [("-", "o", "#0072B2"), ("--", "s", "#E69F00"), ("-.", "^", "#009E73"), (":", "D", "#CC79A7"), ("-", "v", "#333333")]
 for (k, cs, hs, c), (ls, mk, col) in zip(plot, styles):
@@ -106,9 +106,9 @@ for (k, cs, hs, c), (ls, mk, col) in zip(plot, styles):
     bx.plot(f, t, ls=ls, lw=1.3, color=col, label=f"{NAME[k]} ({a:.3f})")
     se = (cs >= c).mean(); sp = (hs < c).mean(); bx.plot(1 - sp, se, marker=mk, ms=4, color=col, mec="white", mew=0.4, ls="none", zorder=5)
 bx.plot([0, 1], [0, 1], color="0.6", ls="--", lw=0.6)
-bx.set_xlabel("1 - specificity"); bx.set_ylabel("Sensitivity"); bx.set_xlim(-0.02, 1.02); bx.set_ylim(-0.02, 1.03); bx.set_aspect("equal")
-bx.legend(frameon=False, fontsize=6, loc="lower right", title="AUC (markers: training cutoff)", title_fontsize=6)
+bx.set_xlabel("1 - specificity"); bx.set_ylabel("Sensitivity"); bx.set_xlim(-0.02, 1.02); bx.set_ylim(-0.02, 1.03); bx.set_aspect("equal"); bx.set_anchor("W")
+bx.legend(frameon=False, fontsize=6.5, loc="center left", bbox_to_anchor=(1.0, 0.5), title="AUC (markers: training cut-off)", title_fontsize=6.5, handlelength=2.2, alignment="left")
 bx.set_title("(b)", loc="left", fontsize=8, x=-0.3, y=1.02)
-fig.tight_layout(w_pad=1.5)
+fig.tight_layout(w_pad=0.8)
 for ext in ("png", "pdf"): fig.savefig(os.path.join(ROOT, "results", "paper_figures", f"fig1_heldout_summary.{ext}"), dpi=600)
 print("cutoffs per fold:", {k: round(c, 4) for k, _, _, c in plot})
